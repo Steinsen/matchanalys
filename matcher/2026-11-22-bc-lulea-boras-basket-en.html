@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game analysis: BC Luleå 96–74 Borås Basket</title>
+<meta name="matchdatum" content="2026-11-22">
+<meta name="description" content="Game analysis of BC Luleå–Borås Basket 96–74 (home, SBL Herr): Luleå won the second half 56–36 with 5 turnovers and 31 points from Galette.">
+<meta property="og:title" content="Game analysis: BC Luleå 96–74 Borås Basket">
+<meta property="og:description" content="Team stats, game flow, lineups and player-by-player notes.">
+<link rel="alternate" hreflang="sv" href="2026-11-22-bc-lulea-boras-basket.html">
+<link rel="alternate" hreflang="en" href="2026-11-22-bc-lulea-boras-basket-en.html">
+<style>:root{--bg:#f6f7fa;--card:#fff;--ink:#1b2130;--muted:#6b7385;--line:#e2e5ec;--accent:#1f5fae;--accentink:#fff;--pos:#1e8a4c;--neg:#c0392b;--grid:#e6e8ee;--axis:#a3a9b6;--warnbg:#f7e6c9;--warn:#9a6a1c;--soft:#eef2f8}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2029;--ink:#e8ebf2;--muted:#9aa2b3;--line:#2c3340;--accent:#5b9bef;--accentink:#0d1420;--pos:#4cc585;--neg:#ef6b5d;--grid:#2a303c;--axis:#566072;--warnbg:#3a2f1c;--warn:#e0b060;--soft:#222935}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
+.kick{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:28px;line-height:1.15;margin:6px 0 16px}
+h2{font-size:21px;margin:36px 0 10px;scroll-margin-top:64px}
+h3{margin:0;font-size:18px}
+p{margin:8px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav div{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;gap:8px}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:14px}
+.score{background:var(--accent);color:var(--accentink);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.score .t{font-size:14px;opacity:.9} .score .s{font-size:40px;font-weight:800;line-height:1.1} .score .r{text-align:right} .score .mid{font-size:13px;opacity:.85;text-align:center}
+.qt{width:100%;border-collapse:collapse;margin-top:10px;background:var(--card);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums;text-align:center;font-size:15px}
+.qt th,.qt td{padding:7px 4px;border-bottom:1px solid var(--line)} .qt tr:last-child td,.qt tr:last-child th{border-bottom:0}
+.qt thead th{color:var(--muted);font-weight:600;font-size:13px;background:var(--soft)}
+.lead{font-size:18px;font-weight:600}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--accent);font-variant-numeric:tabular-nums} .kpi span{font-size:13px;color:var(--muted);line-height:1.3;display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+svg text{font-family:inherit}
+ul.flow{padding:0;list-style:none} ul.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+.tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+table.team{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums;font-size:15px}
+table.team th,table.team td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+table.team th[scope=row]{text-align:left;font-weight:500} table.team thead th{color:var(--muted);font-size:13px;background:var(--soft)}
+table.team tr:last-child>*{border-bottom:0}
+td.w,td.w2{font-weight:700;color:var(--accent)}
+.two{display:grid;gap:10px;margin-top:12px} @media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.good{border-left:4px solid var(--pos)} .bad{border-left:4px solid var(--neg)}
+.two h3{font-size:16px;margin-bottom:4px} .two ul{margin:0;padding-left:18px} .two li{margin:5px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.card header{display:flex;align-items:baseline;gap:8px} .card h3{flex:1} .num{color:var(--muted);font-size:14px}
+.pm{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums} .pm.pos{color:var(--pos)} .pm.neg{color:var(--neg)}
+.stats{display:grid;grid-template-columns:repeat(7,1fr);margin:10px 0 6px;padding:8px 0;background:var(--soft);border-radius:10px;text-align:center}
+.stats div{min-width:0} .stats dd{margin:0;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums} .stats dt{font-size:11px;color:var(--muted)}
+.min{font-size:13px;color:var(--muted);margin:0}
+ol.todo{counter-reset:n;list-style:none;padding:0}
+ol.todo li{counter-increment:n;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0;position:relative}
+ol.todo li::before{content:counter(n);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accentink);font-weight:700;display:grid;place-items:center;font-size:14px}
+.ppp{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px;font-variant-numeric:tabular-nums} .ppp b{color:var(--ink)}
+.sub{font-size:17px;margin:20px 0 4px}
+.five{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}
+.five .who{font-weight:650;margin:0 0 8px;line-height:1.35}
+.fs{display:grid;grid-template-columns:1fr 1.4fr 1fr;background:var(--soft);border-radius:10px;padding:8px 0;text-align:center}
+.fs dd{margin:0;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums} .fs dt{font-size:11px;color:var(--muted)}
+.fs dd.pos{color:var(--pos)} .fs dd.neg{color:var(--neg)}
+.five .note{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.caveat{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+footer{color:var(--muted);font-size:13px;margin-top:36px}
+@media(max-width:380px){body{font-size:16px} h1{font-size:24px} .score .s{font-size:34px} .stats dd{font-size:14px}}
+.back{display:inline-block;margin:0 0 8px;font-size:15px;color:var(--accent);text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px}
+.top .back{margin:0}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card);flex:none}
+.lang a{padding:5px 12px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;line-height:1.3}
+.lang a[aria-current]{background:var(--accent);color:var(--accentink)}</style></head><body>
+<nav aria-label="Contents"><div><a href="#summary">Summary</a><a href="#flow">Game flow</a><a href="#team">Team stats</a><a href="#lineups">Lineups</a><a href="#players">Players</a><a href="#opponent">Borås</a><a href="#next">Next game</a></div></nav>
+<main>
+<div class="top"><a class="back" href="../index.html">← All games</a><div class="lang" role="group" aria-label="Language / Språk"><a href="2026-11-22-bc-lulea-boras-basket.html" hreflang="sv" lang="sv">Svenska</a><a aria-current="page">English</a></div></div>
+<div class="kick">Game analysis · 22 November 2026 · home</div>
+<h1>BC Luleå beat Borås Basket by 22 points at home</h1>
+<div class="score"><div><div class="t">Luleå</div><div class="s">96</div></div><div class="mid">final</div><div class="r"><div class="t">Borås</div><div class="s">74</div></div></div>
+<table class="qt"><thead><tr><th></th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr></thead>
+<tbody><tr><th>Luleå</th><td>20</td><td><b>20</b></td><td><b>27</b></td><td><b>29</b></td></tr><tr><th>Borås</th><td>20</td><td>18</td><td>14</td><td>22</td></tr></tbody></table>
+
+<h2 id="summary">Summary</h2>
+<p class="lead">Luleå won the second half 56–36 and the game 96–74 after leading 40–38 at halftime. The third quarter ended 27–14: Luleå made 6 of 9 threes in the quarter and went from 40–38 to 67–50.</p>
+<div class="kpi"><div><b>5</b><span>turnovers, fewest in the season's analyzed BC Luleå games (previous low 6 vs Borås)</span></div><div><b>14/33</b><span>threes (42%), Galette and Leach 12 of 16</span></div><div><b>1.32</b><span>points per possession vs Borås 1.06</span></div></div>
+<p>Nicolas Galette scored 31 points on 16 shots with 7 of 10 threes and grabbed 10 rebounds, and Jalen Leach scored 21 points on 12 shots. Luleå led for 30:41 of 40 minutes, the last tie was 38–38 with 1:10 left in the second quarter, and the biggest lead was 24 (94–70). Ball security paid off: 10 points off Borås turnovers to 4 and 14 fast-break points to 4. Borås won the offensive glass (11 offensive rebounds to 7) and their bench scored 33 points to Luleå's 8. Luleå have won both meetings this season (113–81 in Borås on 9 October).</p>
+
+<h2 id="flow">Game flow</h2>
+<div class="panel"><svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Lead during the game" xmlns="http://www.w3.org/2000/svg" font-size="11.5"><defs><clipPath id="up"><rect x="0" y="0" width="340" height="139.0"/></clipPath><clipPath id="dn"><rect x="0" y="139.0" width="340" height="190"/></clipPath></defs><rect x="172.6" y="14" width="16.5" height="150" fill="var(--warnbg)"/><text x="180.8" y="25" text-anchor="middle" fill="var(--warn)" font-size="10">Drought</text><line x1="26" x2="332" y1="139.0" y2="139.0" stroke="var(--axis)" stroke-width="0.8"/><text x="22" y="142.0" text-anchor="end" fill="var(--muted)">0</text><line x1="26" x2="332" y1="99.0" y2="99.0" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="102.0" text-anchor="end" fill="var(--muted)">+8</text><line x1="26" x2="332" y1="59.0" y2="59.0" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="62.0" text-anchor="end" fill="var(--muted)">+16</text><line x1="26" x2="332" y1="19.0" y2="19.0" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="22.0" text-anchor="end" fill="var(--muted)">+24</text><line x1="102.5" x2="102.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="179.0" x2="179.0" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="255.5" x2="255.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><text x="64.2" y="177" text-anchor="middle" fill="var(--muted)">Q1</text><text x="140.8" y="177" text-anchor="middle" fill="var(--muted)">Q2</text><text x="217.2" y="177" text-anchor="middle" fill="var(--muted)">Q3</text><text x="293.8" y="177" text-anchor="middle" fill="var(--muted)">Q4</text><polygon points="26.0,139.0 26.0,139.0 30.6,139.0 30.6,154.0 39.4,154.0 39.4,144.0 46.4,144.0 46.4,139.0 46.4,139.0 46.4,134.0 54.1,134.0 54.1,119.0 56.2,119.0 56.2,129.0 58.7,129.0 58.7,119.0 68.2,119.0 68.2,104.0 70.8,104.0 70.8,119.0 74.8,119.0 74.8,134.0 78.2,134.0 78.2,144.0 80.3,144.0 80.3,134.0 82.2,134.0 82.2,149.0 87.6,149.0 87.6,159.0 92.6,159.0 92.6,149.0 95.4,149.0 95.4,159.0 97.7,159.0 97.7,149.0 102.3,149.0 102.3,139.0 108.2,139.0 108.2,129.0 111.1,129.0 111.1,139.0 117.8,139.0 117.8,129.0 119.6,129.0 119.6,139.0 121.2,139.0 121.2,129.0 121.2,129.0 121.2,124.0 129.0,124.0 129.0,119.0 132.3,119.0 132.3,129.0 136.2,129.0 136.2,139.0 143.6,139.0 143.6,129.0 145.9,129.0 145.9,139.0 150.5,139.0 150.5,129.0 153.5,129.0 153.5,114.0 156.2,114.0 156.2,129.0 158.9,129.0 158.9,124.0 160.4,124.0 160.4,129.0 160.4,129.0 160.4,134.0 162.2,134.0 162.2,124.0 170.0,124.0 170.0,139.0 172.6,139.0 172.6,129.0 189.1,129.0 189.1,114.0 194.3,114.0 194.3,99.0 200.6,99.0 200.6,109.0 202.5,109.0 202.5,94.0 204.1,94.0 204.1,104.0 206.2,104.0 206.2,99.0 210.0,99.0 210.0,84.0 213.3,84.0 213.3,94.0 218.4,94.0 218.4,79.0 220.3,79.0 220.3,94.0 222.4,94.0 222.4,89.0 222.4,89.0 222.4,84.0 229.3,84.0 229.3,99.0 232.4,99.0 232.4,89.0 238.1,89.0 238.1,79.0 243.4,79.0 243.4,64.0 246.9,64.0 246.9,54.0 249.9,54.0 249.9,64.0 257.0,64.0 257.0,54.0 260.9,54.0 260.9,49.0 260.9,49.0 260.9,44.0 261.8,44.0 261.8,54.0 266.2,54.0 266.2,64.0 269.8,64.0 269.8,54.0 271.6,54.0 271.6,69.0 273.7,69.0 273.7,54.0 278.7,54.0 278.7,44.0 281.1,44.0 281.1,54.0 282.7,54.0 282.7,44.0 289.2,44.0 289.2,59.0 294.0,59.0 294.0,44.0 296.4,44.0 296.4,29.0 298.1,29.0 298.1,39.0 303.1,39.0 303.1,49.0 304.8,49.0 304.8,34.0 310.0,34.0 310.0,39.0 310.0,39.0 310.0,44.0 311.1,44.0 311.1,29.0 323.7,29.0 323.7,19.0 326.6,19.0 326.6,29.0 328.4,29.0 328.4,19.0 330.4,19.0 330.4,29.0 332.0,29.0 332.0,29.0 332.0,139.0" fill="var(--accent)" opacity="0.18" clip-path="url(#up)"/><polygon points="26.0,139.0 26.0,139.0 30.6,139.0 30.6,154.0 39.4,154.0 39.4,144.0 46.4,144.0 46.4,139.0 46.4,139.0 46.4,134.0 54.1,134.0 54.1,119.0 56.2,119.0 56.2,129.0 58.7,129.0 58.7,119.0 68.2,119.0 68.2,104.0 70.8,104.0 70.8,119.0 74.8,119.0 74.8,134.0 78.2,134.0 78.2,144.0 80.3,144.0 80.3,134.0 82.2,134.0 82.2,149.0 87.6,149.0 87.6,159.0 92.6,159.0 92.6,149.0 95.4,149.0 95.4,159.0 97.7,159.0 97.7,149.0 102.3,149.0 102.3,139.0 108.2,139.0 108.2,129.0 111.1,129.0 111.1,139.0 117.8,139.0 117.8,129.0 119.6,129.0 119.6,139.0 121.2,139.0 121.2,129.0 121.2,129.0 121.2,124.0 129.0,124.0 129.0,119.0 132.3,119.0 132.3,129.0 136.2,129.0 136.2,139.0 143.6,139.0 143.6,129.0 145.9,129.0 145.9,139.0 150.5,139.0 150.5,129.0 153.5,129.0 153.5,114.0 156.2,114.0 156.2,129.0 158.9,129.0 158.9,124.0 160.4,124.0 160.4,129.0 160.4,129.0 160.4,134.0 162.2,134.0 162.2,124.0 170.0,124.0 170.0,139.0 172.6,139.0 172.6,129.0 189.1,129.0 189.1,114.0 194.3,114.0 194.3,99.0 200.6,99.0 200.6,109.0 202.5,109.0 202.5,94.0 204.1,94.0 204.1,104.0 206.2,104.0 206.2,99.0 210.0,99.0 210.0,84.0 213.3,84.0 213.3,94.0 218.4,94.0 218.4,79.0 220.3,79.0 220.3,94.0 222.4,94.0 222.4,89.0 222.4,89.0 222.4,84.0 229.3,84.0 229.3,99.0 232.4,99.0 232.4,89.0 238.1,89.0 238.1,79.0 243.4,79.0 243.4,64.0 246.9,64.0 246.9,54.0 249.9,54.0 249.9,64.0 257.0,64.0 257.0,54.0 260.9,54.0 260.9,49.0 260.9,49.0 260.9,44.0 261.8,44.0 261.8,54.0 266.2,54.0 266.2,64.0 269.8,64.0 269.8,54.0 271.6,54.0 271.6,69.0 273.7,69.0 273.7,54.0 278.7,54.0 278.7,44.0 281.1,44.0 281.1,54.0 282.7,54.0 282.7,44.0 289.2,44.0 289.2,59.0 294.0,59.0 294.0,44.0 296.4,44.0 296.4,29.0 298.1,29.0 298.1,39.0 303.1,39.0 303.1,49.0 304.8,49.0 304.8,34.0 310.0,34.0 310.0,39.0 310.0,39.0 310.0,44.0 311.1,44.0 311.1,29.0 323.7,29.0 323.7,19.0 326.6,19.0 326.6,29.0 328.4,29.0 328.4,19.0 330.4,19.0 330.4,29.0 332.0,29.0 332.0,29.0 332.0,139.0" fill="var(--neg)" opacity="0.22" clip-path="url(#dn)"/><polyline points="26.0,139.0 30.6,139.0 30.6,154.0 39.4,154.0 39.4,144.0 46.4,144.0 46.4,139.0 46.4,139.0 46.4,134.0 54.1,134.0 54.1,119.0 56.2,119.0 56.2,129.0 58.7,129.0 58.7,119.0 68.2,119.0 68.2,104.0 70.8,104.0 70.8,119.0 74.8,119.0 74.8,134.0 78.2,134.0 78.2,144.0 80.3,144.0 80.3,134.0 82.2,134.0 82.2,149.0 87.6,149.0 87.6,159.0 92.6,159.0 92.6,149.0 95.4,149.0 95.4,159.0 97.7,159.0 97.7,149.0 102.3,149.0 102.3,139.0 108.2,139.0 108.2,129.0 111.1,129.0 111.1,139.0 117.8,139.0 117.8,129.0 119.6,129.0 119.6,139.0 121.2,139.0 121.2,129.0 121.2,129.0 121.2,124.0 129.0,124.0 129.0,119.0 132.3,119.0 132.3,129.0 136.2,129.0 136.2,139.0 143.6,139.0 143.6,129.0 145.9,129.0 145.9,139.0 150.5,139.0 150.5,129.0 153.5,129.0 153.5,114.0 156.2,114.0 156.2,129.0 158.9,129.0 158.9,124.0 160.4,124.0 160.4,129.0 160.4,129.0 160.4,134.0 162.2,134.0 162.2,124.0 170.0,124.0 170.0,139.0 172.6,139.0 172.6,129.0 189.1,129.0 189.1,114.0 194.3,114.0 194.3,99.0 200.6,99.0 200.6,109.0 202.5,109.0 202.5,94.0 204.1,94.0 204.1,104.0 206.2,104.0 206.2,99.0 210.0,99.0 210.0,84.0 213.3,84.0 213.3,94.0 218.4,94.0 218.4,79.0 220.3,79.0 220.3,94.0 222.4,94.0 222.4,89.0 222.4,89.0 222.4,84.0 229.3,84.0 229.3,99.0 232.4,99.0 232.4,89.0 238.1,89.0 238.1,79.0 243.4,79.0 243.4,64.0 246.9,64.0 246.9,54.0 249.9,54.0 249.9,64.0 257.0,64.0 257.0,54.0 260.9,54.0 260.9,49.0 260.9,49.0 260.9,44.0 261.8,44.0 261.8,54.0 266.2,54.0 266.2,64.0 269.8,64.0 269.8,54.0 271.6,54.0 271.6,69.0 273.7,69.0 273.7,54.0 278.7,54.0 278.7,44.0 281.1,44.0 281.1,54.0 282.7,54.0 282.7,44.0 289.2,44.0 289.2,59.0 294.0,59.0 294.0,44.0 296.4,44.0 296.4,29.0 298.1,29.0 298.1,39.0 303.1,39.0 303.1,49.0 304.8,49.0 304.8,34.0 310.0,34.0 310.0,39.0 310.0,39.0 310.0,44.0 311.1,44.0 311.1,29.0 323.7,29.0 323.7,19.0 326.6,19.0 326.6,29.0 328.4,29.0 328.4,19.0 330.4,19.0 330.4,29.0 332.0,29.0 332.0,29.0" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linejoin="round"/><circle cx="323.7" cy="19.0" r="2.3" fill="var(--accent)"/><text x="319.7" y="14.0" text-anchor="end" fill="var(--accent)" font-weight="600" font-size="10.5">+24</text><circle cx="87.6" cy="159.0" r="2.3" fill="var(--neg)"/><text x="92.6" y="163.0" fill="var(--neg)" font-weight="600" font-size="10.5">-4</text><text x="179.0" y="188" text-anchor="middle" fill="var(--muted)" font-size="10.5">Lead in points during the game (above zero = Luleå leads)</text></svg></div>
+<ul class="flow">
+<li><span class="tag">Q1 20–20</span>Galette scored 8 of Luleå's first 12 points (a step-back and two threes) and it was 12–5 with 4:29 left. Borås then went on an 8–0 run in 59 seconds (Martinez three, Lake three and layup), and Luleå trailed 14–18 and 16–20. Martinez made 3 of 4 threes in the quarter. Arvidsson scored twice in the last 38 seconds, the second with 1.9 seconds left, to tie it 20–20.</li>
+<li><span class="tag">Q2 20–18</span>Graham grabbed three offensive rebounds on the same possession and tipped in the 22–22 equaliser. Even until 28–28 and a Luleå timeout with 5:33 left. Leach then scored 7 points in 1:18 (pull-up, layup after Naivalurua's offensive rebound and a fast-break three) for 35–30, and Borås called timeout. Johansson's three made it 38–38 with 1:10 left; Galette's second-chance basket gave Luleå a 40–38 halftime lead.</li>
+<li><span class="tag">Q3 27–14</span>Galette hit three threes in 2:44 (43–38, 49–40, 53–42) and Leach another for 46–38. Borås went 3:59 without scoring across halftime and called timeout at 53–42. From 58–50 Luleå went on a 9–0 run in 1:54 (D. Hansson jumper, Galette reverse layup, Leach three and Holmes fast break) to 67–50. Luleå made 9 of 15 shots in the quarter, Borås 6 of 15.</li>
+<li><span class="tag">Q4 29–22</span>Holmes' turnaround and two Naivalurua free throws made it 71–52 in the first 42 seconds. Naivalurua followed with a tip-in and a three, and Arvidsson two drives for 80–61. Galette's three made it 83–64 and Ninkingira's fast-break three after a Naivalurua steal 86–64. Threes from Leach and Galette gave 92–70 and Galette's fast break 94–70 with 1:05 left, the biggest lead of the game.</li>
+</ul>
+<p class="caveat">Scores are given Luleå–Borås. The shaded area in the chart is Luleå's longest scoring drought (2:10 around halftime).</p>
+
+<h2 id="team">Team stats</h2>
+<p class="lead">Luleå scored 1.32 points per possession and Borås 1.06, on roughly 73 and 70 possessions. The gap came from shooting (effective FG% 62.3% vs 49.3%) and ball security (5 turnovers to 6 and 10–4 in points off turnovers). Borås were better on the offensive glass.</p>
+<div class="kpi"><div><b>1.32</b><span>points/possession Luleå (≈ 73 possessions)</span></div><div><b>1.06</b><span>points/possession Borås (≈ 70 possessions)</span></div><div><b>+0.26</b><span>difference per possession</span></div></div>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Borås</th></tr></thead><tbody>
+<tr><th scope="row">Effective FG%</th><td class="w">62.3%</td><td>49.3%</td></tr>
+<tr><th scope="row">Turnovers per possession</th><td class="w">6.9%</td><td>8.6%</td></tr>
+<tr><th scope="row">Offensive rebound rate</th><td>18.9%</td><td class="w2">23.9%</td></tr>
+<tr><th scope="row">Free throws per shot (FTM/FGA)</th><td class="w">0.14</td><td>0.06</td></tr></tbody></table>
+<p class="caveat">Effective FG% counts a three as 1.5 shots. Possessions = field-goal attempts − offensive rebounds + turnovers + 0.44 × free-throw attempts (standard formula, an estimate). Team rebounds are included in the rebound rate.</p>
+<h3 class="sub">All stats</h3>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Borås</th></tr></thead><tbody>
+<tr><th scope="row">Field goals</th><td class="w">36/69</td><td>30/71</td></tr>
+<tr><th scope="row">Two-pointers</th><td class="w">22/36</td><td>20/41</td></tr>
+<tr><th scope="row">Three-pointers</th><td class="w">14/33</td><td>10/30</td></tr>
+<tr><th scope="row">Free throws</th><td class="w">10/13</td><td>4/8</td></tr>
+<tr><th scope="row">Rebounds (off.)</th><td class="w">39 (7)</td><td>36 (11)</td></tr>
+<tr><th scope="row">Assists</th><td class="w">14</td><td>13</td></tr>
+<tr><th scope="row">Turnovers</th><td class="w">5</td><td>6</td></tr>
+<tr><th scope="row">Steals</th><td class="w">3</td><td>1</td></tr>
+<tr><th scope="row">Blocks</th><td class="w">1</td><td>0</td></tr>
+<tr><th scope="row">Fast-break points</th><td class="w">14</td><td>4</td></tr>
+<tr><th scope="row">Points off turnovers</th><td class="w">10</td><td>4</td></tr>
+<tr><th scope="row">Second-chance points</th><td>7</td><td class="w2">9</td></tr>
+<tr><th scope="row">Points in the paint</th><td>34</td><td class="w2">36</td></tr>
+<tr><th scope="row">Bench points</th><td>8</td><td class="w2">33</td></tr>
+<tr><th scope="row">Personal fouls</th><td>13</td><td>15</td></tr></tbody></table>
+<div class="two">
+<div class="panel good"><h3>What worked</h3><ul><li><b>Ball security:</b> 5 turnovers on about 73 possessions (6.9%), and Borås scored only 4 points off them. Galette, Naivalurua and Hansson had 0 turnovers in just over 80 minutes combined.</li><li><b>Three-point shooting:</b> 14 of 33 (42%) and 6 of 9 in the third quarter. Galette 7 of 10, Leach 5 of 6.</li><li><b>Transition:</b> 14 fast-break points to 4. Lake's three turnovers became 8 points right away (Arvidsson layup, Leach and Ninkingira threes).</li><li><b>Third quarter:</b> 27–14, with Borås scoreless for 3:59 and a 9–0 run from 58–50.</li></ul></div>
+<div class="panel bad"><h3>Problems</h3><ul><li><b>Defensive rebounding:</b> Borås grabbed 11 offensive rebounds (23.9%). Graham alone had 7, three of them on the same possession in the second quarter.</li><li><b>Lake's drives:</b> Lake made 9 of 9 two-pointers and scored 16 points in the paint.</li><li><b>Spread of scoring:</b> Galette and Leach scored 52 of 96 points and 12 of 14 threes. The rest made 2 of 17 threes, and the bench scored 8 points to 33.</li><li><b>End of Q1:</b> an 8–0 Borås run in 59 seconds, from 12–5 to 12–13, with Martinez and Lake open for threes.</li></ul></div>
+</div>
+
+<h2 id="lineups">Lineups</h2>
+<p class="lead">13 of Luleå's 14 lineups won or broke even in their minutes. The starting five were +9 in 8:20 and held Borås to 0.64 points per possession.</p>
+<div class="kpi"><div><b>+21</b><span>Arvidsson on court (27:39, 68–47)</span></div><div><b>+9</b><span>starting five (8:20, 18–9)</span></div><div><b>+18</b><span>Arvidsson and Naivalurua together (21:05, 51–33)</span></div></div>
+<table class="team"><thead><tr><th></th><th>Points for–against</th><th>Pts/poss for</th><th>against</th></tr></thead><tbody>
+<tr><th scope="row">Arvidsson on (27:39)</th><td>68–47</td><td class="w">1.34</td><td class="w">0.97</td></tr>
+<tr><th scope="row">Arvidsson off (12:21)</th><td>28–27</td><td>1.28</td><td>1.29</td></tr>
+<tr><th scope="row">Galette on (30:24)</th><td>71–55</td><td>1.27</td><td class="w">1.03</td></tr>
+<tr><th scope="row">Galette off (9:36)</th><td>25–19</td><td class="w">1.48</td><td>1.19</td></tr></tbody></table>
+<p>Luleå won Arvidsson's minutes by 21 and the 12:21 he sat by 1. With him on court Borås scored 0.97 points per possession. Luleå won Galette's minutes by 16 and the 9:36 he sat by 6, so the team held up while the top scorer rested. Plus-minus says something about the team during those minutes, not about individual players.</p>
+<h3 class="sub">Best lineups</h3>
+<article class="five"><p class="who">Leach · Arvidsson · Ninkingira · Galette · Naivalurua (starters)</p><div class="fs"><div><dd>8:20</dd><dt>Minutes</dt></div><div><dd>18–9</dd><dt>Points for–against</dt></div><div><dd class="pos">+9</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 14 possessions</span><span>Pts/poss: <b>1.21</b> for · <b>0.64</b> against</span></div><p class="note">Opened both the first quarter (9–5) and the third (40–38 to 50–42 with threes from Galette and Leach).</p></article>
+<article class="five"><p class="who">D. Hansson · Leach · Nilsson · Galette · Holmes</p><div class="fs"><div><dd>3:23</dd><dt>Minutes</dt></div><div><dd>9–3</dd><dt>Points for–against</dt></div><div><dd class="pos">+6</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 5 possessions</span><span>Pts/poss: <b>1.80</b> for · <b>0.60</b> against</span></div><p class="note">End of the third quarter, from 58–47 to 67–50, including the 9–0 run.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Nilsson · Holmes · Naivalurua</p><div class="fs"><div><dd>8:20</dd><dt>Minutes</dt></div><div><dd>21–17</dd><dt>Points for–against</dt></div><div><dd class="pos">+4</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 15 possessions</span><span>Pts/poss: <b>1.41</b> for · <b>1.21</b> against</span></div><p class="note">As many minutes as the starters: end of Q1, start of Q2 and the first 2:43 of Q4 (67–52 to 76–59).</p></article>
+<h3 class="sub">Weakest lineups</h3>
+<article class="five"><p class="who">D. Hansson · Leach · Ninkingira · Galette · Holmes</p><div class="fs"><div><dd>2:56</dd><dt>Minutes</dt></div><div><dd>5–11</dd><dt>Points for–against</dt></div><div><dd class="neg">−6</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 5 possessions</span><span>Pts/poss: <b>1.00</b> for · <b>2.20</b> against</span></div><p class="note">First quarter from 9–5 to 14–16, including the 8–0 Borås run (two threes and Lake's layup).</p></article>
+<article class="five"><p class="who">Leach · Ninkingira · Steinsen · Galette · Naivalurua</p><div class="fs"><div><dd>4:56</dd><dt>Minutes</dt></div><div><dd>11–11</dd><dt>Points for–against</dt></div><div><dd>±0</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 10 possessions</span><span>Pts/poss: <b>1.11</b> for · <b>1.24</b> against</span></div><p class="note">Played mid-Q2 and mid-Q4 and allowed 1.24 points per possession. Even rather than weak, but the only longer lineup without a plus.</p></article>
+<p>Luleå used 14 lineups and only one had a negative plus-minus. That points to a win built on team defence, even if the scoring came from few players. Bench players Hansson, Holmes and Nilsson were in both lineups that played the decisive minutes of Q3 and the start of Q4.</p>
+<p class="caveat">Possessions per lineup are estimated from play-by-play. Each lineup played only a few minutes, so plus-minus is heavily affected by single possessions and should not be used to judge an individual player. The numbers are computed from substitutions and scoring in the play-by-play and match the official plus-minus exactly for every player.</p>
+
+<h2 id="players">Players – BC Luleå</h2>
+<p>Galette scored 31 points with 10 rebounds, and all ten players who played had a positive or zero plus-minus. Sjöberg did not play.</p>
+<article class="card"><header><span class="num">#44</span><h3>Nicolas Galette</h3><span class="pm pos">+16</span></header>
+<dl class="stats"><div><dd>31</dd><dt>Pts</dt></div><div><dd>12/16</dd><dt>FG</dt></div><div><dd>7/10</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>10</dd><dt>Reb</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>Player of the game: 31 points on 16 shots (96.9% true shooting, shooting efficiency with free throws included), 10 rebounds, 9 of them defensive, and 0 turnovers. Three threes in 2:44 early in the third quarter and 10 points in the first. To build on: 0 free-throw attempts and 1 assist in 30 minutes; more drives to the rim can earn free throws when the shot is guarded.</p><p class="min">30:24 minutes</p></article>
+<article class="card"><header><span class="num">#3</span><h3>Jalen Leach</h3><span class="pm pos">+16</span></header>
+<dl class="stats"><div><dd>21</dd><dt>Pts</dt></div><div><dd>8/12</dd><dt>FG</dt></div><div><dd>5/6</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>2</dd><dt>Reb</dt></div><div><dd>5</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>21 points on 12 shots (87.5% true shooting), 5 of 6 threes and a team-high 5 assists, three of them on Galette threes. 7 points in 1:18 in the second quarter (28–28 to 35–30) and the threes for 46–38, 56–44 and 65–50. To build on: 3 of 6 two-pointers and an offensive foul in the third quarter.</p><p class="min">27:46 minutes</p></article>
+<article class="card"><header><span class="num">#20</span><h3>Jonatan Arvidsson</h3><span class="pm pos">+21</span></header>
+<dl class="stats"><div><dd>17</dd><dt>Pts</dt></div><div><dd>7/14</dd><dt>FG</dt></div><div><dd>0/5</dd><dt>3P</dt></div><div><dd>3/3</dd><dt>FT</dt></div><div><dd>2</dd><dt>Reb</dt></div><div><dd>3</dd><dt>Ast</dt></div><div><dd>2</dd><dt>TO</dt></div></dl>
+<p>7 of 9 two-pointers, 12 points in the paint and 4 fouls drawn. The two baskets in the last 38 seconds of Q1 for 20–20 and two drives in Q4 (78–59, 80–61). Team-best plus-minus (+21). To build on: 0 of 5 threes, while his drives worked better.</p><p class="min">27:39 minutes</p></article>
+<article class="card"><header><span class="num">#13</span><h3>Tuburu Naivalurua</h3><span class="pm pos">+19</span></header>
+<dl class="stats"><div><dd>12</dd><dt>Pts</dt></div><div><dd>4/10</dd><dt>FG</dt></div><div><dd>1/3</dd><dt>3P</dt></div><div><dd>3/4</dd><dt>FT</dt></div><div><dd>9</dd><dt>Reb</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>9 rebounds, 3 offensive, 2 steals, 0 turnovers and 0 fouls in 27 minutes. His Q2 steal led to Arvidsson's layup and his Q4 steal to Ninkingira's three for 86–64. Tip-in and three in Q4 (73–56, 76–59). To build on: 3 of 7 two-pointers, with three missed finishes near the rim.</p><p class="min">26:56 minutes</p></article>
+<article class="card"><header><span class="num">#6</span><h3>Daniel Hansson (C)</h3><span class="pm pos">+9</span></header>
+<dl class="stats"><div><dd>2</dd><dt>Pts</dt></div><div><dd>1/3</dd><dt>FG</dt></div><div><dd>0/2</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>1</dd><dt>Reb</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>0 turnovers in 23 minutes, the steal that became Leach's three for 56–44 and the jumper for 60–50 that started the 9–0 run. Assist on Galette's three for 12–5. To build on: 0 of 2 threes and 2 fouls.</p><p class="min">23:12 minutes</p></article>
+<article class="card"><header><span class="num">#0</span><h3>Robert Holmes</h3><span class="pm pos">+9</span></header>
+<dl class="stats"><div><dd>6</dd><dt>Pts</dt></div><div><dd>3/7</dd><dt>FG</dt></div><div><dd>0/3</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>6</dd><dt>Reb</dt></div><div><dd>2</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>3 of 4 two-pointers, 6 rebounds, the game's only block (on Ivy Curry) and 2 assists. The fast-break layup for 67–50 and the turnaround for 69–52 that opened Q4. To build on: 0 of 3 threes.</p><p class="min">22:40 minutes</p></article>
+<article class="card"><header><span class="num">#12</span><h3>Jonathan Ninkingira</h3><span class="pm pos">+7</span></header>
+<dl class="stats"><div><dd>7</dd><dt>Pts</dt></div><div><dd>1/4</dd><dt>FG</dt></div><div><dd>1/2</dd><dt>3P</dt></div><div><dd>4/6</dd><dt>FT</dt></div><div><dd>1</dd><dt>Reb</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>7 fouls drawn, most on the floor, and the fast-break three for 86–64. Assist on Leach's three for 46–38. To build on: 0 of 2 two-pointers and 2 missed free throws.</p><p class="min">19:44 minutes</p></article>
+<article class="card"><header><span class="num">#2</span><h3>Kembo Nilsson</h3><span class="pm pos">+10</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Pts</dt></div><div><dd>0/2</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>1</dd><dt>Reb</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>0 turnovers and an offensive rebound that gave Arvidsson another shot. With him on court Luleå scored 1.51 points per possession, the team's highest, and he was part of the 9–0 run in Q3. To build on: 0 of 2 shots and 2 fouls in 11:43.</p><p class="min">11:43 minutes</p></article>
+<article class="card"><header><span class="num">#11</span><h3>Leo Steinsen</h3><span class="pm pos">+3</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Pts</dt></div><div><dd>0/0</dd><dt>FG</dt></div><div><dd>–</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>3</dd><dt>Reb</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>3 defensive rebounds and 0 turnovers in 8:21. On court in Q4 as the lead grew from 80–61 to 92–70. No shots; 2 fouls in 35 seconds in Q4 is something to build on.</p><p class="min">8:21 minutes</p></article>
+<article class="card"><header><span class="num">#8</span><h3>Elliot Enbom</h3><span class="pm">±0</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Pts</dt></div><div><dd>0/1</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>0</dd><dt>Reb</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>Played the final 1:35 with one missed three. Too few minutes to say more.</p><p class="min">1:35 minutes</p></article>
+
+<h2 id="opponent">Borås Basket</h2>
+<ul class="flow">
+<li><b>Jalen Lake</b> scored 26 points on 15 shots off the bench, 9 of 9 two-pointers and 16 points in the paint. His 3 turnovers became 8 Luleå points right away (Arvidsson layup, Leach and Ninkingira threes).</li>
+<li><b>Jayden Martinez</b> scored 24 points with 6 of 9 threes, 3 of 4 in the first quarter, and 9 rebounds.</li>
+<li><b>Jordan Ivy Curry</b>, averaging 26.3 points, was held to 6 points on 10 shots and 0 of 3 threes, but had 9 assists and 0 turnovers.</li>
+<li><b>Michael Graham</b> had 7 offensive rebounds but made 3 of 11 shots and 0 of 2 free throws. Borås players other than Lake and Martinez made 10 of 39 shots.</li>
+</ul>
+
+<h2 id="next">Next game</h2>
+<ol class="todo">
+<li><b>Box out.</b> 11 offensive rebounds allowed (23.9%), Graham 7. Three on the same possession in Q2 gave Borås the 22–22 equaliser.</li>
+<li><b>Stop the drives.</b> Lake made 9 of 9 two-pointers and Borås scored 36 points in the paint to Luleå's 34.</li>
+<li><b>More scoring options.</b> Galette and Leach scored 52 of 96 points and 12 of 14 threes; the bench 8 points to 33. When two shooters are guarded, more options are needed.</li>
+<li><b>Keep the ball security and transition.</b> 5 turnovers, 10–4 in points off turnovers and 14–4 on fast breaks are a foundation to build on.</li>
+</ol>
+<footer>Game played 22 November 2026 at Luleå Energi Arena (SBL Herr). Source: official stats and play-by-play (Genius Sports). Referees: Rickard Eriksson, Ramunas Jucevicius and Blazo Begenisic. Attendance: 2,081.</footer>
+</main></body></html>
