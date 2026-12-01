@@ -1,6 +1,45 @@
 {
   "matcher": [
     {
+      "datum": "2026-11-22",
+      "lag": "BC Luleå",
+      "motstandare": "Borås Basket",
+      "hemma": true,
+      "for": 96,
+      "emot": 74,
+      "url": "matcher/2026-11-22-bc-lulea-boras-basket.html",
+      "sammanfattning": "40–38 i halvtid, sedan 56–36 i andra halvlek: Luleå satte 6 av 9 treor i period 3 (27–14) och gjorde bara 5 bollförluster. Galette 31 poäng på 16 skott med 7 av 10 treor, Leach 21 på 12 skott. Lake 26 och Martinez 24 för Borås.",
+      "sammanfattning_en": "40–38 at halftime, then 56–36 in the second half: Luleå made 6 of 9 threes in the third quarter (27–14) and committed only 5 turnovers. Galette 31 points on 16 shots with 7 of 10 threes, Leach 21 on 12 shots. Lake 26 and Martinez 24 for Borås.",
+      "spelare": [
+        "Nicolas Galette",
+        "Jalen Leach",
+        "Jonatan Arvidsson",
+        "Tuburu Naivalurua",
+        "Daniel Hansson",
+        "Robert Holmes",
+        "Jonathan Ninkingira",
+        "Kembo Nilsson",
+        "Leo Steinsen",
+        "Elliot Enbom",
+        "Jalen Lake",
+        "Jayden Martinez",
+        "Jordan Ivy Curry",
+        "Michael Graham",
+        "William Guténius",
+        "Ludvig Johansson",
+        "Simon Maschmann",
+        "David Höök",
+        "Filip Larsson"
+      ],
+      "taggar": [
+        "seger",
+        "hemma",
+        "trepoängsskytte",
+        "bollförluster",
+        "returer"
+      ]
+    },
+    {
       "datum": "2026-11-14",
       "lag": "BC Luleå Steelers",
       "motstandare": "Stockholm Nordväst",
