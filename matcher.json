@@ -1,6 +1,45 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-04",
+      "lag": "BC Luleå",
+      "motstandare": "Köping Stars",
+      "hemma": false,
+      "for": 88,
+      "emot": 86,
+      "url": "matcher/2026-12-04-bc-lulea-koping-stars.html",
+      "sammanfattning": "44–55 i halvtid, sedan 44–31 i andra halvlek: Luleå tog 16 offensiva returer mot 6, satte 19 av 24 straffar och släppte in 3 poäng på matchens sista 6:30. Leach 27 poäng med drivningarna till 83–83 och 85–86 och straffarna till 87–86, Arvidsson 21 med 9 av 9 straffar. Antetokounmpo 20 och Henderson 19 för Köping.",
+      "sammanfattning_en": "44–55 at halftime, then 44–31 in the second half: Luleå grabbed 16 offensive rebounds to 6, made 19 of 24 free throws and allowed 3 points in the last 6:30. Leach 27 points with the drives to 83–83 and 85–86 and the free throws for 87–86, Arvidsson 21 with 9 of 9 free throws. Antetokounmpo 20 and Henderson 19 for Köping.",
+      "spelare": [
+        "Jalen Leach",
+        "Jonatan Arvidsson",
+        "Tuburu Naivalurua",
+        "Jonathan Ninkingira",
+        "Nicolas Galette",
+        "Daniel Hansson",
+        "Robert Holmes",
+        "Tobias Sjöberg",
+        "Kembo Nilsson",
+        "Alex Antetokounmpo",
+        "Jaylin Sean Henderson",
+        "Markeith Lee Browning",
+        "Tre-Vaughn Minott Gauthier",
+        "Adam Tafra",
+        "Felix Broström",
+        "Felix Edwardsson",
+        "Tim Jonsson",
+        "Simon Tekeste"
+      ],
+      "taggar": [
+        "seger",
+        "borta",
+        "offensiva returer",
+        "straffar",
+        "slutminuter",
+        "vändning"
+      ]
+    },
+    {
       "datum": "2026-11-22",
       "lag": "BC Luleå",
       "motstandare": "Borås Basket",
