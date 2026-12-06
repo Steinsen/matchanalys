@@ -1,6 +1,49 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-06",
+      "lag": "BC Luleå Steelers",
+      "motstandare": "Fryshuset Basket",
+      "hemma": true,
+      "for": 69,
+      "emot": 64,
+      "url": "matcher/2026-12-06-bc-lulea-steelers-fryshuset-basket.html",
+      "sammanfattning": "Steelers vann trots 20 av 62 skott, 5 av 26 treor och 18 bollförluster: 24 av 30 straffar mot 11 av 21 och 52–38 i returer. Fryshuset gjorde 10–0 till 61–62 med 1:58 kvar, Steelers avslutade 8–2. Nilsson 15 poäng, Kero 14 poäng, 9 returer och 8 assist, Steinsen 9 av 10 straffar.",
+      "sammanfattning_en": "Steelers won despite 20 of 62 shooting, 5 of 26 threes and 18 turnovers: 24 of 30 free throws against 11 of 21 and 52–38 on the boards. Fryshuset went 10–0 to lead 61–62 with 1:58 left, Steelers finished 8–2. Nilsson 15 points, Kero 14 points, 9 rebounds and 8 assists, Steinsen 9 of 10 free throws.",
+      "spelare": [
+        "Leo Erlandsson",
+        "Leo Steinsen",
+        "Ville Kero",
+        "Kembo Nilsson",
+        "Elliot Enbom",
+        "Erik Persson",
+        "Franck Mugisha",
+        "Noah Olsson",
+        "Gustav Palmqvist",
+        "David Hjertstedt",
+        "Lucas Jansson",
+        "Stefan Pejic",
+        "Malik Diawara Rundqvist",
+        "Elliot Sonko Fooladi",
+        "Rafael Zewde",
+        "Lorenz Patron",
+        "Max Salazar",
+        "Ibrahim Khalil Fadiga",
+        "Vidar Oljeqvist",
+        "Leo Regan",
+        "Olof Skogar"
+      ],
+      "taggar": [
+        "seger",
+        "hemma",
+        "straffar",
+        "returer",
+        "bollförluster",
+        "trepoängsskytte",
+        "avslutning"
+      ]
+    },
+    {
       "datum": "2026-11-22",
       "lag": "BC Luleå",
       "motstandare": "Borås Basket",
