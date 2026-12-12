@@ -1,6 +1,47 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-12",
+      "lag": "BC Luleå Steelers",
+      "motstandare": "Stockholm Nordväst",
+      "hemma": false,
+      "for": 90,
+      "emot": 110,
+      "url": "matcher/2026-12-12-bc-lulea-steelers-stockholm-nordvast.html",
+      "sammanfattning": "Nordväst satte 19 av 45 treor och fick 57 poäng på trepoängsskott. Steelers ledde 13–4 och 20–12, men gjorde 17 bollförluster, 1–13 på fem minuter i period 2 och 16 poäng i period 4. Kero och Steinsen 20 poäng var, Erlandsson 18 och 11 returer; Nasradin 34 för Nordväst.",
+      "sammanfattning_en": "Nordväst made 19 of 45 threes and scored 57 points from three. Steelers led 13–4 and 20–12 but had 17 turnovers, went 1–13 over five minutes in the second quarter and scored 16 in the fourth. Kero and Steinsen 20 points each, Erlandsson 18 and 11 rebounds; Nasradin 34 for Nordväst.",
+      "spelare": [
+        "Leo Erlandsson",
+        "Leo Steinsen",
+        "Ville Kero",
+        "Elliot Enbom",
+        "Calvin Jägare",
+        "Franck Mugisha",
+        "Erik Persson",
+        "Lucas Jansson",
+        "Gustav Palmqvist",
+        "David Hjertstedt",
+        "Jonathan Saine",
+        "Melker Myron",
+        "Kenan Barlov",
+        "Mir Nasradin",
+        "Angelo David Deumaga Kovacic",
+        "Alexander Rusom",
+        "Simon Hagbert",
+        "Baschir Sheikh Abdi",
+        "David Netz",
+        "Noel Hayes",
+        "Leon Mitrovic"
+      ],
+      "taggar": [
+        "förlust",
+        "borta",
+        "trepoängsskytte",
+        "bollförluster",
+        "returer"
+      ]
+    },
+    {
       "datum": "2026-12-06",
       "lag": "BC Luleå Steelers",
       "motstandare": "Fryshuset Basket",
