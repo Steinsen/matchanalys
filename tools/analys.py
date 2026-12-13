@@ -37,6 +37,8 @@ def plen(d, per):
 def elapsed(d, a):
     """Sekunder sedan matchstart för en händelse."""
     per = a["period"]
+    if a.get("periodType") == "OVERTIME":  # FL numreras om från 1 i Genius-flödet
+        per += d.get("periodsMax", 4)
     base = sum(plen(d, p) for p in range(1, per))
     parts = a.get("clock", a.get("gt", "0:0")).split(":")
     rem = int(parts[0]) * 60 + int(parts[1]) + (int(parts[2]) / 100 if len(parts) > 2 else 0)
@@ -63,6 +65,8 @@ def analyse(d, us):
     pers = sorted({int(k[1:-6]) for k in T[us] if k.startswith("p") and k.endswith("_score")})
     out["perioder"] = [{"period": p, "for": T[us].get(f"p{p}_score"), "emot": T[them].get(f"p{p}_score")}
                        for p in pers if T[us].get(f"p{p}_score") is not None]
+    if T[us].get("ot_score") is not None:
+        out["perioder"].append({"period": "FL", "for": T[us]["ot_score"], "emot": T[them].get("ot_score")})
 
     # lagstatistik + fyra faktorer
     def team(t, o):
@@ -290,7 +294,8 @@ def lead_svg(pts, periods=4, plen_min=10, events=()):
     if mx[1] > 0:
         o.append(f'<circle cx="{X(mx[0]):.1f}" cy="{Y(mx[1]):.1f}" r="2.3" fill="var(--accent)"/><text x="{X(mx[0]) - 4:.1f}" y="{Y(mx[1]) - 5:.1f}" text-anchor="end" fill="var(--accent)" font-weight="600" font-size="10.5">+{mx[1]}</text>')
     if mn[1] < 0:
-        o.append(f'<circle cx="{X(mn[0]):.1f}" cy="{Y(mn[1]):.1f}" r="2.3" fill="var(--neg)"/><text x="{X(mn[0]) + 5:.1f}" y="{Y(mn[1]) + 4:.1f}" fill="var(--neg)" font-weight="600" font-size="10.5">{mn[1]}</text>')
+        near_end = X(mn[0]) > W - R - 24  # etikett vänster om punkten vid diagrammets högerkant
+        o.append(f'<circle cx="{X(mn[0]):.1f}" cy="{Y(mn[1]):.1f}" r="2.3" fill="var(--neg)"/><text x="{X(mn[0]) + (-5 if near_end else 5):.1f}" y="{Y(mn[1]) + 4:.1f}"{' text-anchor="end"' if near_end else ''} fill="var(--neg)" font-weight="600" font-size="10.5">{mn[1]}</text>')
     o.append(f'<text x="{(L + W - R) / 2}" y="{H - 2}" text-anchor="middle" fill="var(--muted)" font-size="10.5">Ledning i poäng under matchen (över noll = vi leder)</text></svg>')
     return "".join(o)
 
