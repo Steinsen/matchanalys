@@ -1,6 +1,49 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-13",
+      "lag": "BC Luleå Steelers",
+      "motstandare": "Fryshuset Basket",
+      "hemma": false,
+      "for": 61,
+      "emot": 64,
+      "url": "matcher/2026-12-13-bc-lulea-steelers-fryshuset-basket.html",
+      "sammanfattning": "Steelers ledde med 16 (27–11) och 37–27 i halvtid men förlorade period 3 med 11–25 efter 8 bollförluster. Från 60–57 med 5:18 kvar blev det 1 poäng på 9 skott, medan Fryshuset tog 6 offensiva returer. 5 av 30 treor och 18 av 30 straffar; Enbom 19 poäng och 8 av 8 straffar, Diawara Rundqvist 23 för Fryshuset.",
+      "sammanfattning_en": "Steelers led by 16 (27–11) and 37–27 at half-time but lost the third quarter 11–25 with 8 turnovers. From 60–57 with 5:18 left they scored 1 point on 9 shots while Fryshuset grabbed 6 offensive rebounds. 5 of 30 threes and 18 of 30 free throws; Enbom 19 points and 8 of 8 free throws, Diawara Rundqvist 23 for Fryshuset.",
+      "spelare": [
+        "Elliot Enbom",
+        "Calvin Jägare",
+        "Ville Kero",
+        "David Hjertstedt",
+        "Leo Erlandsson",
+        "Erik Persson",
+        "Franck Mugisha",
+        "Lucas Jansson",
+        "Gustav Palmqvist",
+        "Oscar Jakobsson",
+        "Malik Diawara Rundqvist",
+        "Elliot Sonko Fooladi",
+        "Rafael Zewde",
+        "Leo Regan",
+        "Lorenz Patron",
+        "Oscar Magnusson Murray",
+        "Stefan Pejic",
+        "Ibrahim Khalil Fadiga",
+        "Theodosios Kalpakas",
+        "Vidar Oljeqvist",
+        "Olof Skogar"
+      ],
+      "taggar": [
+        "förlust",
+        "borta",
+        "trepoängsskytte",
+        "straffar",
+        "bollförluster",
+        "returer",
+        "slutminuter"
+      ]
+    },
+    {
       "datum": "2026-12-12",
       "lag": "BC Luleå Steelers",
       "motstandare": "Stockholm Nordväst",
