@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchanalys: BC Luleå 62–87 Nässjö Basket</title>
+<meta name="matchdatum" content="2026-12-15">
+<meta name="description" content="BC Luleå ledde 20–8 men Nässjö vann de tre sista perioderna 72–40 och matchen 87–62. Luleå satte 5 av 28 treor och 2 av 17 skott i period 4.">
+<style>:root{--bg:#f6f7fa;--card:#fff;--ink:#1b2130;--muted:#6b7385;--line:#e2e5ec;--accent:#1f5fae;--accentink:#fff;--pos:#1e8a4c;--neg:#c0392b;--grid:#e6e8ee;--axis:#a3a9b6;--warnbg:#f7e6c9;--warn:#9a6a1c;--soft:#eef2f8}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2029;--ink:#e8ebf2;--muted:#9aa2b3;--line:#2c3340;--accent:#5b9bef;--accentink:#0d1420;--pos:#4cc585;--neg:#ef6b5d;--grid:#2a303c;--axis:#566072;--warnbg:#3a2f1c;--warn:#e0b060;--soft:#222935}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
+.kick{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:28px;line-height:1.15;margin:6px 0 16px}
+h2{font-size:21px;margin:36px 0 10px;scroll-margin-top:64px}
+h3{margin:0;font-size:18px}
+p{margin:8px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav div{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;gap:8px}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:14px}
+.score{background:var(--accent);color:var(--accentink);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.score .t{font-size:14px;opacity:.9} .score .s{font-size:40px;font-weight:800;line-height:1.1} .score .r{text-align:right} .score .mid{font-size:13px;opacity:.85;text-align:center}
+.qt{width:100%;border-collapse:collapse;margin-top:10px;background:var(--card);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums;text-align:center;font-size:15px}
+.qt th,.qt td{padding:7px 4px;border-bottom:1px solid var(--line)} .qt tr:last-child td,.qt tr:last-child th{border-bottom:0}
+.qt thead th{color:var(--muted);font-weight:600;font-size:13px;background:var(--soft)}
+.lead{font-size:18px;font-weight:600}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--accent);font-variant-numeric:tabular-nums} .kpi span{font-size:13px;color:var(--muted);line-height:1.3;display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+svg text{font-family:inherit}
+ul.flow{padding:0;list-style:none} ul.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+.tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+table.team{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums;font-size:15px}
+table.team th,table.team td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+table.team th[scope=row]{text-align:left;font-weight:500} table.team thead th{color:var(--muted);font-size:13px;background:var(--soft)}
+table.team tr:last-child>*{border-bottom:0}
+td.w,td.w2{font-weight:700;color:var(--accent)}
+.two{display:grid;gap:10px;margin-top:12px} @media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.good{border-left:4px solid var(--pos)} .bad{border-left:4px solid var(--neg)}
+.two h3{font-size:16px;margin-bottom:4px} .two ul{margin:0;padding-left:18px} .two li{margin:5px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.card header{display:flex;align-items:baseline;gap:8px} .card h3{flex:1} .num{color:var(--muted);font-size:14px}
+.pm{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums} .pm.pos{color:var(--pos)} .pm.neg{color:var(--neg)}
+.stats{display:grid;grid-template-columns:repeat(7,1fr);margin:10px 0 6px;padding:8px 0;background:var(--soft);border-radius:10px;text-align:center}
+.stats div{min-width:0} .stats dd{margin:0;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums} .stats dt{font-size:11px;color:var(--muted)}
+.min{font-size:13px;color:var(--muted);margin:0}
+ol.todo{counter-reset:n;list-style:none;padding:0}
+ol.todo li{counter-increment:n;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0;position:relative}
+ol.todo li::before{content:counter(n);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accentink);font-weight:700;display:grid;place-items:center;font-size:14px}
+.ppp{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px;font-variant-numeric:tabular-nums} .ppp b{color:var(--ink)}
+.sub{font-size:17px;margin:20px 0 4px}
+.five{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}
+.five .who{font-weight:650;margin:0 0 8px;line-height:1.35}
+.fs{display:grid;grid-template-columns:1fr 1.4fr 1fr;background:var(--soft);border-radius:10px;padding:8px 0;text-align:center}
+.fs dd{margin:0;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums} .fs dt{font-size:11px;color:var(--muted)}
+.fs dd.pos{color:var(--pos)} .fs dd.neg{color:var(--neg)}
+.five .note{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.caveat{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+footer{color:var(--muted);font-size:13px;margin-top:36px}
+@media(max-width:380px){body{font-size:16px} h1{font-size:24px} .score .s{font-size:34px} .stats dd{font-size:14px}}
+.back{display:inline-block;margin:0 0 8px;font-size:15px;color:var(--accent);text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px}
+.top .back{margin:0}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card);flex:none}
+.lang a{padding:5px 12px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;line-height:1.3}
+.lang a[aria-current]{background:var(--accent);color:var(--accentink)}
+</style></head><body>
+<nav aria-label="Innehåll"><div><a href="#sammanfattning">Sammanfattning</a><a href="#forlopp">Förlopp</a><a href="#lag">Lagstatistik</a><a href="#femmor">Femmor</a><a href="#spelare">Spelare</a><a href="#motstandare">Nässjö</a><a href="#nasta">Nästa match</a></div></nav>
+<main>
+<div class="top"><a class="back" href="../index.html">← Alla matcher</a></div>
+<div class="kick">Matchanalys · 15 december 2026 · hemma</div>
+<h1>BC Luleå ledde med 12 i första perioden men föll 62–87 hemma mot Nässjö</h1>
+<div class="score"><div><div class="t">Luleå</div><div class="s">62</div></div><div class="mid">slut</div><div class="r"><div class="t">Nässjö</div><div class="s">87</div></div></div>
+<table class="qt"><thead><tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>P4</th></tr></thead>
+<tbody><tr><th>Luleå</th><td><b>22</b></td><td>13</td><td>19</td><td>8</td></tr><tr><th>Nässjö</th><td>15</td><td><b>24</b></td><td><b>22</b></td><td><b>26</b></td></tr></tbody></table>
+
+<h2 id="sammanfattning">Sammanfattning</h2>
+<p class="lead">Luleå ledde 13–2 och 20–8 i första perioden, men Nässjö vann de tre sista perioderna med 72–40. Luleås sista ledning var 44–43 med 8:07 kvar av period 3. I period 4 satte Luleå 2 av 17 skott (1 av 10 treor) och Nässjö vann perioden med 26–8.</p>
+<div class="kpi"><div><b>5/28</b><span>trepoängare för Luleå (17,9 %), Nässjö 5 av 11</span></div><div><b>26–46</b><span>poäng i 3-sekundersområdet</span></div><div><b>14–64</b><span>bänkpoäng; Ruffin, Sherrel och Brooks Jr gjorde 62 av Nässjös</span></div></div>
+<p>Luleå gjorde 0,81 poäng per anfall och Nässjö 1,16, på ungefär 75–77 anfall var. Nässjö tog sig till korgen: 22 av 32 på lay-ups och dunkar, mot Luleås 13 av 24, och gjorde 25 poäng på Luleås 14 bollförluster. Tuburu Naivalurua var Luleås bäste med 16 poäng på 8 skott och 7 av 8 straffar. Från Nässjös bänk kom Dartaye Ruffin (24 poäng, 8 av 9) och Asthon Sherrel (21 poäng, 8 av 11). Mötena den här säsongen står 1–1 efter Luleås 91–74 hemma den 13 oktober.</p>
+
+<h2 id="forlopp">Matchförlopp</h2>
+<div class="panel"><svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Ledningen under matchen" xmlns="http://www.w3.org/2000/svg" font-size="11.5"><defs><clipPath id="up"><rect x="0" y="0" width="340" height="64.0"/></clipPath><clipPath id="dn"><rect x="0" y="64.0" width="340" height="190"/></clipPath></defs><rect x="244.3" y="14" width="23.3" height="150" fill="var(--warnbg)"/><text x="255.9" y="25" text-anchor="middle" fill="var(--warn)" font-size="10">Torka</text><line x1="26" x2="332" y1="156.3" y2="156.3" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="159.3" text-anchor="end" fill="var(--muted)">-24</text><line x1="26" x2="332" y1="125.5" y2="125.5" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="128.5" text-anchor="end" fill="var(--muted)">-16</text><line x1="26" x2="332" y1="94.8" y2="94.8" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="97.8" text-anchor="end" fill="var(--muted)">-8</text><line x1="26" x2="332" y1="64.0" y2="64.0" stroke="var(--axis)" stroke-width="0.8"/><text x="22" y="67.0" text-anchor="end" fill="var(--muted)">0</text><line x1="26" x2="332" y1="33.2" y2="33.2" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="36.2" text-anchor="end" fill="var(--muted)">+8</text><line x1="102.5" x2="102.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="179.0" x2="179.0" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="255.5" x2="255.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><text x="64.2" y="177" text-anchor="middle" fill="var(--muted)">P1</text><text x="140.8" y="177" text-anchor="middle" fill="var(--muted)">P2</text><text x="217.2" y="177" text-anchor="middle" fill="var(--muted)">P3</text><text x="293.8" y="177" text-anchor="middle" fill="var(--muted)">P4</text><polygon points="26.0,64.0 26.0,64.0 31.2,64.0 31.2,56.3 35.4,56.3 35.4,64.0 37.3,64.0 37.3,56.3 39.4,56.3 39.4,44.8 55.5,44.8 55.5,37.1 58.0,37.1 58.0,29.4 62.5,29.4 62.5,25.5 62.5,25.5 62.5,21.7 64.9,21.7 64.9,29.4 69.1,29.4 69.1,37.1 79.7,37.1 79.7,29.4 83.8,29.4 83.8,17.8 87.4,17.8 87.4,25.5 93.7,25.5 93.7,21.7 93.7,21.7 93.7,17.8 96.8,17.8 96.8,29.4 98.4,29.4 98.4,37.1 100.6,37.1 100.6,44.8 102.5,44.8 102.5,37.1 106.2,37.1 106.2,44.8 114.0,44.8 114.0,40.9 116.3,40.9 116.3,48.6 121.0,48.6 121.0,56.3 123.0,56.3 123.0,52.5 123.0,52.5 123.0,48.6 125.6,48.6 125.6,60.2 128.7,60.2 128.7,71.7 131.7,71.7 131.7,64.0 140.4,64.0 140.4,67.8 142.1,67.8 142.1,60.2 146.3,60.2 146.3,56.3 146.3,56.3 146.3,52.5 149.3,52.5 149.3,60.2 153.2,60.2 153.2,67.8 159.3,67.8 159.3,75.5 160.6,75.5 160.6,71.7 160.6,71.7 160.6,67.8 163.5,67.8 163.5,79.4 175.0,79.4 175.0,83.2 175.0,83.2 175.0,87.1 178.2,87.1 178.2,79.4 181.1,79.4 181.1,75.5 181.1,75.5 181.1,71.7 183.1,71.7 183.1,79.4 184.1,79.4 184.1,71.7 188.4,71.7 188.4,60.2 191.8,60.2 191.8,67.8 193.4,67.8 193.4,60.2 196.8,60.2 196.8,64.0 200.3,64.0 200.3,71.7 202.3,71.7 202.3,67.8 202.3,67.8 202.3,64.0 204.5,64.0 204.5,71.7 207.8,71.7 207.8,79.4 220.5,79.4 220.5,87.1 223.9,87.1 223.9,75.5 226.4,75.5 226.4,79.4 226.4,79.4 226.4,83.2 230.0,83.2 230.0,90.9 237.5,90.9 237.5,94.8 238.7,94.8 238.7,87.1 241.1,87.1 241.1,83.2 244.3,83.2 244.3,75.5 246.9,75.5 246.9,79.4 246.9,79.4 246.9,83.2 255.3,83.2 255.3,90.9 260.2,90.9 260.2,94.8 267.6,94.8 267.6,83.2 276.8,83.2 276.8,79.4 279.4,79.4 279.4,87.1 286.1,87.1 286.1,98.6 290.7,98.6 290.7,102.5 290.7,102.5 290.7,106.3 292.8,106.3 292.8,102.5 298.2,102.5 298.2,106.3 298.2,106.3 298.2,110.2 300.4,110.2 300.4,117.8 300.4,117.8 300.4,121.7 302.7,121.7 302.7,117.8 302.7,117.8 302.7,121.7 307.1,121.7 307.1,129.4 312.6,129.4 312.6,133.2 313.5,133.2 313.5,137.1 315.3,137.1 315.3,140.9 315.3,140.9 315.3,144.8 319.5,144.8 319.5,152.5 321.1,152.5 321.1,144.8 322.4,144.8 322.4,152.5 329.9,152.5 329.9,160.2 332.0,160.2 332.0,160.2 332.0,64.0" fill="var(--accent)" opacity="0.18" clip-path="url(#up)"/><polygon points="26.0,64.0 26.0,64.0 31.2,64.0 31.2,56.3 35.4,56.3 35.4,64.0 37.3,64.0 37.3,56.3 39.4,56.3 39.4,44.8 55.5,44.8 55.5,37.1 58.0,37.1 58.0,29.4 62.5,29.4 62.5,25.5 62.5,25.5 62.5,21.7 64.9,21.7 64.9,29.4 69.1,29.4 69.1,37.1 79.7,37.1 79.7,29.4 83.8,29.4 83.8,17.8 87.4,17.8 87.4,25.5 93.7,25.5 93.7,21.7 93.7,21.7 93.7,17.8 96.8,17.8 96.8,29.4 98.4,29.4 98.4,37.1 100.6,37.1 100.6,44.8 102.5,44.8 102.5,37.1 106.2,37.1 106.2,44.8 114.0,44.8 114.0,40.9 116.3,40.9 116.3,48.6 121.0,48.6 121.0,56.3 123.0,56.3 123.0,52.5 123.0,52.5 123.0,48.6 125.6,48.6 125.6,60.2 128.7,60.2 128.7,71.7 131.7,71.7 131.7,64.0 140.4,64.0 140.4,67.8 142.1,67.8 142.1,60.2 146.3,60.2 146.3,56.3 146.3,56.3 146.3,52.5 149.3,52.5 149.3,60.2 153.2,60.2 153.2,67.8 159.3,67.8 159.3,75.5 160.6,75.5 160.6,71.7 160.6,71.7 160.6,67.8 163.5,67.8 163.5,79.4 175.0,79.4 175.0,83.2 175.0,83.2 175.0,87.1 178.2,87.1 178.2,79.4 181.1,79.4 181.1,75.5 181.1,75.5 181.1,71.7 183.1,71.7 183.1,79.4 184.1,79.4 184.1,71.7 188.4,71.7 188.4,60.2 191.8,60.2 191.8,67.8 193.4,67.8 193.4,60.2 196.8,60.2 196.8,64.0 200.3,64.0 200.3,71.7 202.3,71.7 202.3,67.8 202.3,67.8 202.3,64.0 204.5,64.0 204.5,71.7 207.8,71.7 207.8,79.4 220.5,79.4 220.5,87.1 223.9,87.1 223.9,75.5 226.4,75.5 226.4,79.4 226.4,79.4 226.4,83.2 230.0,83.2 230.0,90.9 237.5,90.9 237.5,94.8 238.7,94.8 238.7,87.1 241.1,87.1 241.1,83.2 244.3,83.2 244.3,75.5 246.9,75.5 246.9,79.4 246.9,79.4 246.9,83.2 255.3,83.2 255.3,90.9 260.2,90.9 260.2,94.8 267.6,94.8 267.6,83.2 276.8,83.2 276.8,79.4 279.4,79.4 279.4,87.1 286.1,87.1 286.1,98.6 290.7,98.6 290.7,102.5 290.7,102.5 290.7,106.3 292.8,106.3 292.8,102.5 298.2,102.5 298.2,106.3 298.2,106.3 298.2,110.2 300.4,110.2 300.4,117.8 300.4,117.8 300.4,121.7 302.7,121.7 302.7,117.8 302.7,117.8 302.7,121.7 307.1,121.7 307.1,129.4 312.6,129.4 312.6,133.2 313.5,133.2 313.5,137.1 315.3,137.1 315.3,140.9 315.3,140.9 315.3,144.8 319.5,144.8 319.5,152.5 321.1,152.5 321.1,144.8 322.4,144.8 322.4,152.5 329.9,152.5 329.9,160.2 332.0,160.2 332.0,160.2 332.0,64.0" fill="var(--neg)" opacity="0.22" clip-path="url(#dn)"/><polyline points="26.0,64.0 31.2,64.0 31.2,56.3 35.4,56.3 35.4,64.0 37.3,64.0 37.3,56.3 39.4,56.3 39.4,44.8 55.5,44.8 55.5,37.1 58.0,37.1 58.0,29.4 62.5,29.4 62.5,25.5 62.5,25.5 62.5,21.7 64.9,21.7 64.9,29.4 69.1,29.4 69.1,37.1 79.7,37.1 79.7,29.4 83.8,29.4 83.8,17.8 87.4,17.8 87.4,25.5 93.7,25.5 93.7,21.7 93.7,21.7 93.7,17.8 96.8,17.8 96.8,29.4 98.4,29.4 98.4,37.1 100.6,37.1 100.6,44.8 102.5,44.8 102.5,37.1 106.2,37.1 106.2,44.8 114.0,44.8 114.0,40.9 116.3,40.9 116.3,48.6 121.0,48.6 121.0,56.3 123.0,56.3 123.0,52.5 123.0,52.5 123.0,48.6 125.6,48.6 125.6,60.2 128.7,60.2 128.7,71.7 131.7,71.7 131.7,64.0 140.4,64.0 140.4,67.8 142.1,67.8 142.1,60.2 146.3,60.2 146.3,56.3 146.3,56.3 146.3,52.5 149.3,52.5 149.3,60.2 153.2,60.2 153.2,67.8 159.3,67.8 159.3,75.5 160.6,75.5 160.6,71.7 160.6,71.7 160.6,67.8 163.5,67.8 163.5,79.4 175.0,79.4 175.0,83.2 175.0,83.2 175.0,87.1 178.2,87.1 178.2,79.4 181.1,79.4 181.1,75.5 181.1,75.5 181.1,71.7 183.1,71.7 183.1,79.4 184.1,79.4 184.1,71.7 188.4,71.7 188.4,60.2 191.8,60.2 191.8,67.8 193.4,67.8 193.4,60.2 196.8,60.2 196.8,64.0 200.3,64.0 200.3,71.7 202.3,71.7 202.3,67.8 202.3,67.8 202.3,64.0 204.5,64.0 204.5,71.7 207.8,71.7 207.8,79.4 220.5,79.4 220.5,87.1 223.9,87.1 223.9,75.5 226.4,75.5 226.4,79.4 226.4,79.4 226.4,83.2 230.0,83.2 230.0,90.9 237.5,90.9 237.5,94.8 238.7,94.8 238.7,87.1 241.1,87.1 241.1,83.2 244.3,83.2 244.3,75.5 246.9,75.5 246.9,79.4 246.9,79.4 246.9,83.2 255.3,83.2 255.3,90.9 260.2,90.9 260.2,94.8 267.6,94.8 267.6,83.2 276.8,83.2 276.8,79.4 279.4,79.4 279.4,87.1 286.1,87.1 286.1,98.6 290.7,98.6 290.7,102.5 290.7,102.5 290.7,106.3 292.8,106.3 292.8,102.5 298.2,102.5 298.2,106.3 298.2,106.3 298.2,110.2 300.4,110.2 300.4,117.8 300.4,117.8 300.4,121.7 302.7,121.7 302.7,117.8 302.7,117.8 302.7,121.7 307.1,121.7 307.1,129.4 312.6,129.4 312.6,133.2 313.5,133.2 313.5,137.1 315.3,137.1 315.3,140.9 315.3,140.9 315.3,144.8 319.5,144.8 319.5,152.5 321.1,152.5 321.1,144.8 322.4,144.8 322.4,152.5 329.9,152.5 329.9,160.2 332.0,160.2 332.0,160.2" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linejoin="round"/><circle cx="83.8" cy="17.8" r="2.3" fill="var(--accent)"/><text x="79.8" y="12.8" text-anchor="end" fill="var(--accent)" font-weight="600" font-size="10.5">+12</text><circle cx="329.9" cy="160.2" r="2.3" fill="var(--neg)"/><text x="324.9" y="164.2" text-anchor="end" fill="var(--neg)" font-weight="600" font-size="10.5">-25</text><text x="179.0" y="188" text-anchor="middle" fill="var(--muted)" font-size="10.5">Ledning i poäng under matchen (över noll = vi leder)</text></svg></div>
+<ul class="flow">
+<li><span class="tag">P1 22–15</span>Galettes två lay-ups på Arvidssons passningar gav 4–2. Från 2–2 gick Luleå på 11–0: Leachs trea efter Naivaluruas steal, Arvidssons returlay-up, Naivaluruas dunk efter Galettes steal och Ninkingiras 2 av 3 straffar till 13–2. Hanssons trea gav 18–6 och Naivaluruas straffar 20–8, matchens största ledning. Holmes och Nilsson tappade bollen på två raka anfall (20–15), och Hanssons pull-up vid slutsignalen gav 22–15. Luleå hade 8 assist i perioden.</li>
+<li><span class="tag">P2 13–24</span>Stefanovics tip-in gav 23–21 och Sherrels trea efter Arvidssons bollförlust Nässjös första ledning, 25–27 med 6:35 kvar. Naivaluruas dunk, Galettes lay-up och Holmes två straffar gav 31–28 med 4:17 kvar. Sedan 2–11: två bollförluster av Arvidsson blev Brooks Jr:s hoppskott och Johanssons snabba anfall, Brooks Jr satte en trea till 33–37 och efter Hanssons tillbakaspel fick Ruffin två straffar. Arvidssons returlay-up med 6 sekunder kvar gav 35–39. Luleå satte 0 av 6 treor och gjorde 5 bollförluster i perioden.</li>
+<li><span class="tag">P3 19–22</span>Galettes snabba anfall, Holmes trea och Arvidssons lay-up gav 44–43 med 8:07 kvar, Luleås sista ledning. Arvidssons straffar gav 46–46. Sedan gjorde Sherrel 11 poäng i perioden, bland annat 46–48 och 46–52 efter Galettes bollförlust, och Luleå var poänglöst i 2:49 tills Naivaluruas trea gav 49–52. Arvidssons bollförlust blev Sherrels lay-up till 49–56. Naivaluruas steal och snabba anfall gav 54–57, men Ruffins returlay-up i sista sekunden 54–61.</li>
+<li><span class="tag">P4 8–26</span>Leachs trea efter Naivaluruas offensiva retur gav 57–62 med 8:25 kvar, och Arvidssons straff 58–62. Sedan 4–25 på de sista 7:13. Ruffins lay-up och hans trea efter Naivaluruas bollförlust gav 58–67, och Jonsson Samatehs and-one efter Leachs bollförlust 59–73 med 4:08 kvar. Nässjö gick till straffslinjen 17 gånger i perioden (11 satta) och Luleå sköt 2 av 17 från fältet.</li>
+</ul>
+<p class="caveat">Ställningar anges Luleå–Nässjö. Det markerade fältet i diagrammet är Luleås längsta period utan poäng (3:03 över periodpausen, från 54–57 till 57–62).</p>
+
+<h2 id="lag">Lagstatistik</h2>
+<p class="lead">Luleå gjorde 0,81 poäng per anfall och Nässjö 1,16. Nässjö var bättre i alla fyra faktorerna, mest i skotteffektiviteten: effektiv FG% 56,8 % mot 36,4 %.</p>
+<div class="kpi"><div><b>0,81</b><span>poäng/anfall Luleå (≈ 77 anfall)</span></div><div><b>1,16</b><span>poäng/anfall Nässjö (≈ 75 anfall)</span></div><div><b>−0,36</b><span>skillnad per anfall</span></div></div>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Nässjö</th></tr></thead><tbody>
+<tr><th scope="row">Effektiv FG%</th><td>36,4 %</td><td class="w2">56,8 %</td></tr>
+<tr><th scope="row">Bollförlust per anfall</th><td>18,2 %</td><td class="w2">16,1 %</td></tr>
+<tr><th scope="row">Offensiv returandel</th><td>17,0 %</td><td class="w2">29,0 %</td></tr>
+<tr><th scope="row">Straffar per skott (FTM/FGA)</th><td>0,32</td><td class="w2">0,34</td></tr></tbody></table>
+<p class="caveat">Effektiv FG% räknar en trea som 1,5 skott. Anfall = skottförsök − offensiva returer + bollförluster + 0,44 × straffförsök (standardformel, uppskattning). Lagreturer ingår i returandelen.</p>
+<h3 class="sub">All statistik</h3>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Nässjö</th></tr></thead><tbody>
+<tr><th scope="row">Skott från fältet</th><td>19/59</td><td class="w2">31/59</td></tr>
+<tr><th scope="row">Tvåpoängare</th><td>14/31</td><td class="w2">26/48</td></tr>
+<tr><th scope="row">Trepoängare</th><td>5/28</td><td class="w2">5/11</td></tr>
+<tr><th scope="row">Straffar</th><td class="w">19/27</td><td>20/29</td></tr>
+<tr><th scope="row">Returer (off.)</th><td>30 (8)</td><td class="w2">45 (9)</td></tr>
+<tr><th scope="row">Assist</th><td>13</td><td class="w2">21</td></tr>
+<tr><th scope="row">Bollförluster</th><td>14</td><td class="w2">12</td></tr>
+<tr><th scope="row">Steals</th><td>6</td><td class="w2">8</td></tr>
+<tr><th scope="row">Block</th><td>3</td><td class="w2">6</td></tr>
+<tr><th scope="row">Poäng snabba anfall</th><td class="w">15</td><td>10</td></tr>
+<tr><th scope="row">Poäng på bollförluster</th><td>15</td><td class="w2">25</td></tr>
+<tr><th scope="row">Andrachanspoäng</th><td>10</td><td class="w2">12</td></tr>
+<tr><th scope="row">Poäng i 3-sek.-området</th><td>26</td><td class="w2">46</td></tr>
+<tr><th scope="row">Bänkpoäng</th><td>14</td><td class="w2">64</td></tr>
+<tr><th scope="row">Personliga fouls</th><td>22</td><td>21</td></tr></tbody></table>
+<div class="two">
+<div class="panel good"><h3>Det som fungerade</h3><ul><li><b>Första perioden:</b> 22–15 med 8 assist och ett 11–0-ryck. Nässjö sköt 7 av 17 och gjorde 4 bollförluster.</li><li><b>Snabba anfall:</b> 15 poäng mot 10, med Naivaluruas dunk efter Galettes steal och hans eget snabba anfall till 54–57.</li><li><b>Straffarna:</b> 19 av 27, Naivalurua 7 av 8 och Leach 4 av 5. Arvidsson tvingade fram 7 fouls.</li><li><b>Returer i försvar:</b> Galette tog 10 defensiva returer och 12 totalt.</li></ul></div>
+<div class="panel bad"><h3>Problemen</h3><ul><li><b>Trepoängsskyttet:</b> 5 av 28. 0 av 6 i period 2 och 1 av 10 i period 4. Nästan hälften av Luleås skott (28 av 59) var treor.</li><li><b>3-sekundersområdet:</b> 26–46. Nässjö satte 22 av 32 lay-ups och dunkar, och Ruffin och Sherrel tillsammans 16 av 20 skott.</li><li><b>Bollförlusterna:</b> 14, som gav Nässjö 25 poäng. 5 kom i period 2 när 31–28 blev 33–39.</li><li><b>Period 4:</b> 8–26, 2 av 17 skott och 17 straffförsök till Nässjö på 10 minuter.</li></ul></div>
+</div>
+
+<h2 id="femmor">Femmor</h2>
+<p class="lead">Startfemman vann sina 10:12 med 19–13. Resten av matchen, 29:48 med andra femmor, slutade 43–74.</p>
+<div class="kpi"><div><b>+6</b><span>startfemman (10:12, 19–13)</span></div><div><b>−31</b><span>alla andra femmor (29:48, 43–74)</span></div><div><b>1,29</b><span>Nässjös poäng/anfall med Ninkingira på bänken (0,98 med honom på plan)</span></div></div>
+<table class="team"><thead><tr><th></th><th>Poäng för–emot</th><th>Poäng/anfall för</th><th>emot</th></tr></thead><tbody>
+<tr><th scope="row">Ninkingira på plan (18:42)</th><td>30–30</td><td>0,91</td><td>0,98</td></tr>
+<tr><th scope="row">Ninkingira på bänken (21:18)</th><td>32–57</td><td>0,73</td><td>1,29</td></tr>
+<tr><th scope="row">Naivalurua på plan (29:34)</th><td>50–62</td><td>0,94</td><td>1,18</td></tr>
+<tr><th scope="row">Naivalurua på bänken (10:26)</th><td>12–25</td><td>0,50</td><td>1,12</td></tr>
+<tr><th scope="row">Hansson på plan (25:11)</th><td>32–63</td><td>0,60</td><td>1,21</td></tr>
+<tr><th scope="row">Hansson på bänken (14:49)</th><td>30–24</td><td>1,28</td><td>1,05</td></tr></tbody></table>
+<p>Luleå spelade jämnt i Ninkingiras minuter och förlorade minuterna utan honom med 25. Han hade 3 fouls redan i halvtid och 4 med 3:48 kvar av period 3. Luleås anfall stannade mest när Hansson var på plan, 0,60 poäng per anfall. Han spelade de sista 5:57 av period 4, från 58–67 till 62–87, så det är ett mönster för femmorna han spelade i, inte ett omdöme om honom.</p>
+<h3 class="sub">Bästa femmorna</h3>
+<article class="five"><p class="who">Leach · Arvidsson · Ninkingira · Galette · Naivalurua (start)</p><div class="fs"><div><dd>10:12</dd><dt>Speltid</dt></div><div><dd>19–13</dd><dt>Poäng för–emot</dt></div><div><dd class="pos">+6</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 16 anfall</span><span>Poäng/anfall: <b>1,21</b> för · <b>0,87</b> emot</span></div><p class="note">Öppnade matchen med 11–2 och spelade 2:55 i början av period 4 (54–62 till 58–67).</p></article>
+<article class="five"><p class="who">Leach · Arvidsson · Galette · Holmes · Naivalurua</p><div class="fs"><div><dd>4:37</dd><dt>Speltid</dt></div><div><dd>11–11</dd><dt>Poäng för–emot</dt></div><div><dd>±0</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 8 anfall</span><span>Poäng/anfall: <b>1,42</b> för · <b>1,40</b> emot</span></div><p class="note">Öppnade period 3 från 35–39 till 46–50, med Holmes trea och Arvidssons lay-up till 44–43.</p></article>
+<h3 class="sub">Svagaste femmorna</h3>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Leach · Galette · Holmes</p><div class="fs"><div><dd>1:35</dd><dt>Speltid</dt></div><div><dd>0–6</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−6</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 5 anfall</span><span>Poäng/anfall: <b>0,00</b> för · <b>1,29</b> emot</span></div><p class="note">Period 4 från 60–77 till 60–83.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Leach · Galette · Naivalurua</p><div class="fs"><div><dd>2:38</dd><dt>Speltid</dt></div><div><dd>4–9</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−5</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 6 anfall</span><span>Poäng/anfall: <b>0,63</b> för · <b>1,48</b> emot</span></div><p class="note">Mest i period 4 från 58–67 till 60–74, med Leachs bollförlust som blev Jonsson Samatehs and-one.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Nilsson · Holmes · Naivalurua</p><div class="fs"><div><dd>4:04</dd><dt>Speltid</dt></div><div><dd>9–13</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−4</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 8 anfall</span><span>Poäng/anfall: <b>1,08</b> för · <b>1,46</b> emot</span></div><p class="note">Slutet av period 1 (13–6 till 22–15) och period 3 från 49–52 till 49–56, med Arvidssons bollförlust till Sherrels lay-up.</p></article>
+<p>Luleå använde 17 femmor. Startfemman spelade bara 10:12 tillsammans, delvis för att Ninkingira fick foulproblem. Bästa paret var Ninkingira och Naivalurua (+6 på 12:40). Av de fem svagaste paren innehöll alla Hansson, men det sammanfaller med att han spelade slutet av period 4.</p>
+<p class="caveat">Antal anfall per femma är uppskattat från play-by-play. Femmorna spelade bara några minuter var, så +/- påverkas mycket av enstaka anfall och ska inte användas för att döma en enskild spelare. Siffrorna är räknade från byten och poäng i play-by-play och stämmer med den officiella +/- inom ±2 för alla spelare (skillnaden kommer från straffar kring byten).</p>
+
+<h2 id="spelare">Spelare – BC Luleå</h2>
+<p>Naivalurua bar anfallet med 16 poäng och 69,4 % true shooting (skotteffektivitet där straffar räknas in). Leach, Arvidsson och Galette, som snittar 16–20 poäng, gjorde 30 tillsammans. Nio spelare fick speltid; Enbom och Gonzalez spelade inte.</p>
+<article class="card"><header><span class="num">#13</span><h3>Tuburu Naivalurua</h3><span class="pm neg">−14</span></header>
+<dl class="stats"><div><dd>16</dd><dt>Poäng</dt></div><div><dd>4/8</dd><dt>FG</dt></div><div><dd>1/4</dd><dt>3P</dt></div><div><dd>7/8</dd><dt>FT</dt></div><div><dd>3</dd><dt>Ret</dt></div><div><dd>4</dd><dt>Ast</dt></div><div><dd>2</dd><dt>TO</dt></div></dl>
+<p>Lagets bästa match: 16 poäng på 8 skott, 7 av 8 straffar, 4 assist, 2 steals och 1 block. Två dunkar (11–2 och 27–27), trean till 49–52 och steal med snabbt anfall till 54–57. Det som kan bli bättre: 0 av 2 treor i period 4 och bollförlusten vid 58–64 som blev Ruffins trea.</p><p class="min">29:34 speltid</p></article>
+<article class="card"><header><span class="num">#20</span><h3>Jonatan Arvidsson</h3><span class="pm neg">−13</span></header>
+<dl class="stats"><div><dd>11</dd><dt>Poäng</dt></div><div><dd>4/6</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>3/6</dd><dt>FT</dt></div><div><dd>5</dd><dt>Ret</dt></div><div><dd>6</dd><dt>Ast</dt></div><div><dd>4</dd><dt>TO</dt></div></dl>
+<p>6 assist (Galettes två första lay-ups, Naivaluruas två dunkar, treorna från Hansson och Holmes), 4 av 6 skott, 2 offensiva returer och 7 framtvingade fouls. Det som kan bli bättre: 4 bollförluster, alla i period 2 och 3, som Nässjö gjorde 9 poäng på, och 3 av 6 straffar (0 av 2 vid 60–78).</p><p class="min">28:53 speltid</p></article>
+<article class="card"><header><span class="num">#3</span><h3>Jalen Leach</h3><span class="pm neg">−21</span></header>
+<dl class="stats"><div><dd>10</dd><dt>Poäng</dt></div><div><dd>2/9</dd><dt>FG</dt></div><div><dd>2/7</dd><dt>3P</dt></div><div><dd>4/5</dd><dt>FT</dt></div><div><dd>2</dd><dt>Ret</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Trean till 7–2 efter Naivaluruas steal och trean till 57–62 i period 4 efter en offensiv retur. 4 av 5 straffar, 2 offensiva returer och ett block. Det som kan bli bättre: 2 av 9 skott (44,6 % true shooting) mot säsongssnittet 20,2 poäng, 0 av 2 tvåpoängare och bollförlusten vid 59–71.</p><p class="min">30:48 speltid</p></article>
+<article class="card"><header><span class="num">#44</span><h3>Nicolas Galette</h3><span class="pm neg">−19</span></header>
+<dl class="stats"><div><dd>9</dd><dt>Poäng</dt></div><div><dd>4/14</dd><dt>FG</dt></div><div><dd>0/4</dd><dt>3P</dt></div><div><dd>1/2</dd><dt>FT</dt></div><div><dd>12</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>12 returer (10 defensiva), 2 steals och lagets två första korgar. Snabba anfall till 39–41 i period 3, mest speltid i laget. Det som kan bli bättre: 4 av 14 skott, 0 av 4 treor och 3 missade lay-ups i period 4, varav en blockerad.</p><p class="min">33:40 speltid</p></article>
+<article class="card"><header><span class="num">#0</span><h3>Robert Holmes</h3><span class="pm neg">−17</span></header>
+<dl class="stats"><div><dd>7</dd><dt>Poäng</dt></div><div><dd>2/9</dd><dt>FG</dt></div><div><dd>1/5</dd><dt>3P</dt></div><div><dd>2/2</dd><dt>FT</dt></div><div><dd>4</dd><dt>Ret</dt></div><div><dd>2</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Trean till 42–41 i period 3, två straffar till 31–28 och dunken till 62–83. 2 assist, bland annat till Arvidssons lay-up till 44–43, och 1 steal. Det som kan bli bättre: 2 av 9 skott, 4 fouls, varav 2 skyddsfouls i period 3, och 0 av 2 treor i period 4.</p><p class="min">21:23 speltid</p></article>
+<article class="card"><header><span class="num">#6</span><h3>Daniel Hansson (K)</h3><span class="pm neg">−30</span></header>
+<dl class="stats"><div><dd>5</dd><dt>Poäng</dt></div><div><dd>2/8</dd><dt>FG</dt></div><div><dd>1/4</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>1</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Trean till 18–6 och pull-upen vid slutsignalen till 22–15 i period 1. 1 bollförlust på 25 minuter. Det som kan bli bättre: 0 av 5 skott efter period 1, 0 assist, tillbakaspelet med 43 sekunder kvar av period 2 och skyddsfoulen vid 58–67. +/- påverkas av att han spelade de sista 5:57, när Nässjö gick från 58–67 till 62–87.</p><p class="min">25:11 speltid</p></article>
+<article class="card"><header><span class="num">#12</span><h3>Jonathan Ninkingira</h3><span class="pm">±0</span></header>
+<dl class="stats"><div><dd>2</dd><dt>Poäng</dt></div><div><dd>0/2</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>2/3</dd><dt>FT</dt></div><div><dd>1</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Laget spelade 30–30 med honom på plan och Nässjö gjorde 0,98 poäng per anfall, lägst av Luleås spelare. 2 av 3 straffar i 11–0-rycket. Det som kan bli bättre: 4 fouls, 3 av dem före halvtid, som begränsade speltiden till 18:42, och stegfelet i början av period 4.</p><p class="min">18:42 speltid</p></article>
+<article class="card"><header><span class="num">#2</span><h3>Kembo Nilsson</h3><span class="pm neg">−4</span></header>
+<dl class="stats"><div><dd>2</dd><dt>Poäng</dt></div><div><dd>1/2</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>0/1</dd><dt>FT</dt></div><div><dd>0</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Snabbt anfall till 15–6 och ett block på Johansson i period 3. Det som kan bli bättre: 3 fouls på 7:46, två av dem på period 4:s första 37 sekunder, och bollförlusten i slutet av period 1.</p><p class="min">7:46 speltid</p></article>
+<article class="card"><header><span class="num">#11</span><h3>Leo Steinsen</h3><span class="pm neg">−7</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Poäng</dt></div><div><dd>0/1</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>1</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Spelade 4:03 i början av period 2 och sista 1:37. 1 defensiv retur, 1 missad trea och 1 bollförlust. För få minuter för att säga mer.</p><p class="min">4:03 speltid</p></article>
+
+<h2 id="motstandare">Nässjö</h2>
+<ul class="flow">
+<li><b>Dartaye Ruffin (#22)</b> 24 poäng på 21:51 från bänken, 8 av 9 skott, 2 av 2 treor och 6 framtvingade fouls. 9 poäng i period 4, bland annat trean till 58–67. Säsongssnitt 6,3 poäng.</li>
+<li><b>Asthon Sherrel (#11)</b> 21 poäng, 8 av 11, 3 steals och 2 block. 11 poäng i period 3, nästan allt på lay-ups.</li>
+<li><b>Derreck Brooks Jr (#32)</b> 17 poäng på 9 skott och 8 returer. 10 poäng i period 2 när Nässjö vände 31–28 till 33–39.</li>
+<li><b>Jhonny Tovar (#34)</b> 14 returer (12 defensiva), 4 assist och 2 block. <b>Mass Jonsson Samateh (#12)</b> styrde med 7 assist och +32.</li>
+</ul>
+
+<h2 id="nasta">Till nästa match</h2>
+<ol class="todo">
+<li><b>Skottval.</b> 28 av 59 skott var treor och 5 gick i (17,9 %). Tvåpoängarna gick in på 45,2 %. Fler attacker mot korgen och treor ur passningsspel, inte på första touchen.</li>
+<li><b>Stäng 3-sekundersområdet.</b> Nässjö gjorde 46 poäng där och satte 22 av 32 lay-ups och dunkar. Hjälpförsvaret mot Ruffin och Sherrel, som tog 20 skott och satte 16.</li>
+<li><b>Bollvård i period 2 och 3.</b> 8 bollförluster i de perioderna och 25 poäng emot på bollförluster under matchen. Nässjö tog 8 steals, Sherrel 3 av dem, och 4 av Arvidssons bollförluster blev 9 poäng.</li>
+<li><b>Fouls i slutperioden.</b> Nässjö fick 17 straffförsök i period 4. Hålla Ninkingira utan tidiga fouls, eftersom laget vann hans minuter jämnt.</li>
+</ol>
+<footer>Match spelad 15 december 2026 i Luleå Energi Arena. Källa: officiell statistik och play-by-play (Genius Sports). Publik: 1 278.</footer>
+</main></body></html>

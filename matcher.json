@@ -1,6 +1,44 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-15",
+      "lag": "BC Luleå",
+      "motstandare": "Nässjö Basket",
+      "hemma": true,
+      "for": 62,
+      "emot": 87,
+      "url": "matcher/2026-12-15-bc-lulea-nassjo-basket.html",
+      "sammanfattning": "Luleå ledde 20–8 och 22–15 efter första perioden, men Nässjö vann de tre sista perioderna med 72–40 och period 4 med 26–8 (Luleå 2 av 17 skott). Luleå satte 5 av 28 treor och förlorade 3-sekundersområdet med 26–46; Nässjös bänk gjorde 64 poäng, Ruffin 24 och Sherrel 21. Naivalurua bäst i Luleå med 16 poäng på 8 skott.",
+      "sammanfattning_en": "Luleå led 20–8 and 22–15 after the first quarter, but Nässjö won the last three quarters 72–40 and the fourth 26–8 (Luleå 2 of 17 shooting). Luleå made 5 of 28 threes and lost the paint 26–46; Nässjö's bench scored 64, Ruffin 24 and Sherrel 21. Naivalurua led Luleå with 16 points on 8 shots.",
+      "spelare": [
+        "Nicolas Galette",
+        "Jalen Leach",
+        "Tuburu Naivalurua",
+        "Jonatan Arvidsson",
+        "Daniel Hansson",
+        "Robert Holmes",
+        "Jonathan Ninkingira",
+        "Kembo Nilsson",
+        "Leo Steinsen",
+        "Jhonny Tovar",
+        "Mass Jonsson Samateh",
+        "Derreck Brooks Jr",
+        "Asthon Sherrel",
+        "Anton Johansson",
+        "Dartaye Ruffin",
+        "Rahsaan Edwards",
+        "Abdou Medjedoub",
+        "Oliver Stefanovic"
+      ],
+      "taggar": [
+        "förlust",
+        "hemma",
+        "trepoängsskytte",
+        "3-sekundersområdet",
+        "bänkpoäng"
+      ]
+    },
+    {
       "datum": "2026-12-13",
       "lag": "BC Luleå Steelers",
       "motstandare": "Fryshuset Basket",
