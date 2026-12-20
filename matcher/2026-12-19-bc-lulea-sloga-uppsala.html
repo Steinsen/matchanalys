@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchanalys: Sloga Uppsala 78–83 BC Luleå</title>
+<meta name="matchdatum" content="2026-12-19">
+<meta name="description" content="BC Luleå vände 29–37 till seger 83–78 borta mot Sloga Uppsala. 25–13 i period 3, 8 bollförluster mot 11 och 30 poäng av Jonatan Arvidsson.">
+<style>:root{--bg:#f6f7fa;--card:#fff;--ink:#1b2130;--muted:#6b7385;--line:#e2e5ec;--accent:#1f5fae;--accentink:#fff;--pos:#1e8a4c;--neg:#c0392b;--grid:#e6e8ee;--axis:#a3a9b6;--warnbg:#f7e6c9;--warn:#9a6a1c;--soft:#eef2f8}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2029;--ink:#e8ebf2;--muted:#9aa2b3;--line:#2c3340;--accent:#5b9bef;--accentink:#0d1420;--pos:#4cc585;--neg:#ef6b5d;--grid:#2a303c;--axis:#566072;--warnbg:#3a2f1c;--warn:#e0b060;--soft:#222935}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
+.kick{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:28px;line-height:1.15;margin:6px 0 16px}
+h2{font-size:21px;margin:36px 0 10px;scroll-margin-top:64px}
+h3{margin:0;font-size:18px}
+p{margin:8px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav div{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;gap:8px}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:14px}
+.score{background:var(--accent);color:var(--accentink);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.score .t{font-size:14px;opacity:.9} .score .s{font-size:40px;font-weight:800;line-height:1.1} .score .r{text-align:right} .score .mid{font-size:13px;opacity:.85;text-align:center}
+.qt{width:100%;border-collapse:collapse;margin-top:10px;background:var(--card);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums;text-align:center;font-size:15px}
+.qt th,.qt td{padding:7px 4px;border-bottom:1px solid var(--line)} .qt tr:last-child td,.qt tr:last-child th{border-bottom:0}
+.qt thead th{color:var(--muted);font-weight:600;font-size:13px;background:var(--soft)}
+.lead{font-size:18px;font-weight:600}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--accent);font-variant-numeric:tabular-nums} .kpi span{font-size:13px;color:var(--muted);line-height:1.3;display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+svg text{font-family:inherit}
+ul.flow{padding:0;list-style:none} ul.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+.tag{display:inline-block;font-weight:700;color:var(--accent);margin-right:6px}
+table.team{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums;font-size:15px}
+table.team th,table.team td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+table.team th[scope=row]{text-align:left;font-weight:500} table.team thead th{color:var(--muted);font-size:13px;background:var(--soft)}
+table.team tr:last-child>*{border-bottom:0}
+td.w,td.w2{font-weight:700;color:var(--accent)}
+.two{display:grid;gap:10px;margin-top:12px} @media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.good{border-left:4px solid var(--pos)} .bad{border-left:4px solid var(--neg)}
+.two h3{font-size:16px;margin-bottom:4px} .two ul{margin:0;padding-left:18px} .two li{margin:5px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.card header{display:flex;align-items:baseline;gap:8px} .card h3{flex:1} .num{color:var(--muted);font-size:14px}
+.pm{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums} .pm.pos{color:var(--pos)} .pm.neg{color:var(--neg)}
+.stats{display:grid;grid-template-columns:repeat(7,1fr);margin:10px 0 6px;padding:8px 0;background:var(--soft);border-radius:10px;text-align:center}
+.stats div{min-width:0} .stats dd{margin:0;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums} .stats dt{font-size:11px;color:var(--muted)}
+.min{font-size:13px;color:var(--muted);margin:0}
+ol.todo{counter-reset:n;list-style:none;padding:0}
+ol.todo li{counter-increment:n;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;margin:10px 0;position:relative}
+ol.todo li::before{content:counter(n);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accentink);font-weight:700;display:grid;place-items:center;font-size:14px}
+.ppp{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px;font-variant-numeric:tabular-nums} .ppp b{color:var(--ink)}
+.sub{font-size:17px;margin:20px 0 4px}
+.five{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}
+.five .who{font-weight:650;margin:0 0 8px;line-height:1.35}
+.fs{display:grid;grid-template-columns:1fr 1.4fr 1fr;background:var(--soft);border-radius:10px;padding:8px 0;text-align:center}
+.fs dd{margin:0;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums} .fs dt{font-size:11px;color:var(--muted)}
+.fs dd.pos{color:var(--pos)} .fs dd.neg{color:var(--neg)}
+.five .note{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.caveat{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+footer{color:var(--muted);font-size:13px;margin-top:36px}
+@media(max-width:380px){body{font-size:16px} h1{font-size:24px} .score .s{font-size:34px} .stats dd{font-size:14px}}
+.back{display:inline-block;margin:0 0 8px;font-size:15px;color:var(--accent);text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px}
+.top .back{margin:0}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card);flex:none}
+.lang a{padding:5px 12px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;line-height:1.3}
+.lang a[aria-current]{background:var(--accent);color:var(--accentink)}
+</style></head><body>
+<nav aria-label="Innehåll"><div><a href="#sammanfattning">Sammanfattning</a><a href="#forlopp">Förlopp</a><a href="#lag">Lagstatistik</a><a href="#femmor">Femmor</a><a href="#spelare">Spelare</a><a href="#motstandare">Sloga</a><a href="#nasta">Nästa match</a></div></nav>
+<main>
+<div class="top"><a class="back" href="../index.html">← Alla matcher</a></div>
+<div class="kick">Matchanalys · 19 december 2026 · borta</div>
+<h1>BC Luleå vände 29–37 och vann med 83–78 borta mot Sloga Uppsala</h1>
+<div class="score"><div><div class="t">Luleå</div><div class="s">83</div></div><div class="mid">slut</div><div class="r"><div class="t">Sloga</div><div class="s">78</div></div></div>
+<table class="qt"><thead><tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>P4</th></tr></thead>
+<tbody><tr><th>Luleå</th><td>16</td><td>18</td><td><b>25</b></td><td>24</td></tr><tr><th>Sloga</th><td><b>17</b></td><td><b>20</b></td><td>13</td><td><b>28</b></td></tr></tbody></table>
+
+<h2 id="sammanfattning">Sammanfattning</h2>
+<p class="lead">Luleå låg under med 29–37 en minut före halvtid, vände med ett 17–2-ryck över pausen och vann period 3 med 25–13. Sloga kom ikapp till 74–71 med 2:46 kvar, men Jonatan Arvidsson gjorde 12 av Luleås sista 13 poäng.</p>
+<div class="kpi"><div><b>30</b><span>poäng för Arvidsson (11 av 19, 8 av 8 straffar), 16 av dem i period 4</span></div><div><b>8–11</b><span>bollförluster; Arvidsson och Leach 0 på 63 minuter</span></div><div><b>40–28</b><span>poäng i 3-sekundersområdet</span></div></div>
+<p>Lagen sköt lika bra (effektiv FG% 44,2 % mot 44,4 %), så Luleå vann på färre bollförluster, 7 steals mot 2 och fler poäng nära korgen. Robert Holmes gjorde 20 poäng och 10 returer från bänken. Sloga höll matchen nära med 10 av 33 treor, Kj Debricks 8 offensiva returer och 11 av 13 straffar i period 4. Luleå bröt två raka förluster och har vunnit båda mötena med Sloga den här säsongen, efter 108–77 hemma den 2 oktober.</p>
+
+<h2 id="forlopp">Matchförlopp</h2>
+<div class="panel"><svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Ledningen under matchen" xmlns="http://www.w3.org/2000/svg" font-size="11.5"><defs><clipPath id="up"><rect x="0" y="0" width="340" height="102.6"/></clipPath><clipPath id="dn"><rect x="0" y="102.6" width="340" height="190"/></clipPath></defs><rect x="138.2" y="14" width="25.5" height="150" fill="var(--warnbg)"/><text x="151.0" y="25" text-anchor="middle" fill="var(--warn)" font-size="10">Torka</text><line x1="26" x2="332" y1="157.2" y2="157.2" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="160.2" text-anchor="end" fill="var(--muted)">-8</text><line x1="26" x2="332" y1="129.9" y2="129.9" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="132.9" text-anchor="end" fill="var(--muted)">-4</text><line x1="26" x2="332" y1="102.6" y2="102.6" stroke="var(--axis)" stroke-width="0.8"/><text x="22" y="105.6" text-anchor="end" fill="var(--muted)">0</text><line x1="26" x2="332" y1="75.4" y2="75.4" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="78.4" text-anchor="end" fill="var(--muted)">+4</text><line x1="26" x2="332" y1="48.1" y2="48.1" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="51.1" text-anchor="end" fill="var(--muted)">+8</text><line x1="26" x2="332" y1="20.8" y2="20.8" stroke="var(--grid)" stroke-width="0.5"/><text x="22" y="23.8" text-anchor="end" fill="var(--muted)">+12</text><line x1="102.5" x2="102.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="179.0" x2="179.0" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><line x1="255.5" x2="255.5" y1="14" y2="164" stroke="var(--axis)" stroke-dasharray="2 2" stroke-width="0.6"/><text x="64.2" y="177" text-anchor="middle" fill="var(--muted)">P1</text><text x="140.8" y="177" text-anchor="middle" fill="var(--muted)">P2</text><text x="217.2" y="177" text-anchor="middle" fill="var(--muted)">P3</text><text x="293.8" y="177" text-anchor="middle" fill="var(--muted)">P4</text><polygon points="26.0,102.6 26.0,102.6 38.1,102.6 38.1,116.3 38.1,116.3 38.1,123.1 42.4,123.1 42.4,143.5 44.1,143.5 44.1,123.1 51.1,123.1 51.1,116.3 58.3,116.3 58.3,129.9 61.0,129.9 61.0,123.1 67.5,123.1 67.5,109.5 77.8,109.5 77.8,123.1 83.4,123.1 83.4,109.5 83.4,109.5 83.4,102.6 86.1,102.6 86.1,89.0 88.0,89.0 88.0,102.6 89.5,102.6 89.5,82.2 92.6,82.2 92.6,102.6 98.8,102.6 98.8,116.3 101.2,116.3 101.2,109.5 104.3,109.5 104.3,95.8 108.2,95.8 108.2,75.4 109.5,75.4 109.5,89.0 116.9,89.0 116.9,75.4 119.6,75.4 119.6,95.8 123.4,95.8 123.4,116.3 129.0,116.3 129.0,129.9 133.1,129.9 133.1,143.5 138.2,143.5 138.2,123.1 150.1,123.1 150.1,129.9 158.0,129.9 158.0,143.5 163.7,143.5 163.7,129.9 164.2,129.9 164.2,123.1 166.6,123.1 166.6,143.5 170.7,143.5 170.7,157.2 172.5,157.2 172.5,136.7 177.9,136.7 177.9,123.1 180.1,123.1 180.1,116.3 187.4,116.3 187.4,102.6 193.3,102.6 193.3,116.3 195.2,116.3 195.2,95.8 198.9,95.8 198.9,82.2 202.1,82.2 202.1,68.5 207.1,68.5 207.1,54.9 210.2,54.9 210.2,75.4 212.7,75.4 212.7,61.7 214.2,61.7 214.2,75.4 216.3,75.4 216.3,54.9 224.7,54.9 224.7,41.3 230.6,41.3 230.6,48.1 233.1,48.1 233.1,41.3 233.1,41.3 233.1,34.5 237.3,34.5 237.3,20.8 241.9,20.8 241.9,34.5 244.0,34.5 244.0,20.8 249.8,20.8 249.8,41.3 259.9,41.3 259.9,61.7 261.8,61.7 261.8,48.1 264.7,48.1 264.7,61.7 266.7,61.7 266.7,75.4 269.9,75.4 269.9,61.7 274.8,61.7 274.8,48.1 285.0,48.1 285.0,54.9 287.6,54.9 287.6,41.3 288.5,41.3 288.5,61.7 294.7,61.7 294.7,68.5 294.7,68.5 294.7,75.4 296.2,75.4 296.2,54.9 300.1,54.9 300.1,48.1 300.1,48.1 300.1,41.3 301.0,41.3 301.0,48.1 301.0,48.1 301.0,54.9 301.0,54.9 301.0,61.7 304.3,61.7 304.3,54.9 304.3,54.9 304.3,48.1 306.5,48.1 306.5,68.5 310.8,68.5 310.8,82.2 316.5,82.2 316.5,68.5 321.1,68.5 321.1,54.9 321.8,54.9 321.8,61.7 321.8,61.7 321.8,68.5 323.0,68.5 323.0,54.9 325.2,54.9 325.2,48.1 329.1,48.1 329.1,54.9 329.1,54.9 329.1,61.7 329.1,61.7 329.1,68.5 329.6,68.5 329.6,61.7 329.6,61.7 329.6,54.9 330.1,54.9 330.1,68.5 332.0,68.5 332.0,68.5 332.0,102.6" fill="var(--accent)" opacity="0.18" clip-path="url(#up)"/><polygon points="26.0,102.6 26.0,102.6 38.1,102.6 38.1,116.3 38.1,116.3 38.1,123.1 42.4,123.1 42.4,143.5 44.1,143.5 44.1,123.1 51.1,123.1 51.1,116.3 58.3,116.3 58.3,129.9 61.0,129.9 61.0,123.1 67.5,123.1 67.5,109.5 77.8,109.5 77.8,123.1 83.4,123.1 83.4,109.5 83.4,109.5 83.4,102.6 86.1,102.6 86.1,89.0 88.0,89.0 88.0,102.6 89.5,102.6 89.5,82.2 92.6,82.2 92.6,102.6 98.8,102.6 98.8,116.3 101.2,116.3 101.2,109.5 104.3,109.5 104.3,95.8 108.2,95.8 108.2,75.4 109.5,75.4 109.5,89.0 116.9,89.0 116.9,75.4 119.6,75.4 119.6,95.8 123.4,95.8 123.4,116.3 129.0,116.3 129.0,129.9 133.1,129.9 133.1,143.5 138.2,143.5 138.2,123.1 150.1,123.1 150.1,129.9 158.0,129.9 158.0,143.5 163.7,143.5 163.7,129.9 164.2,129.9 164.2,123.1 166.6,123.1 166.6,143.5 170.7,143.5 170.7,157.2 172.5,157.2 172.5,136.7 177.9,136.7 177.9,123.1 180.1,123.1 180.1,116.3 187.4,116.3 187.4,102.6 193.3,102.6 193.3,116.3 195.2,116.3 195.2,95.8 198.9,95.8 198.9,82.2 202.1,82.2 202.1,68.5 207.1,68.5 207.1,54.9 210.2,54.9 210.2,75.4 212.7,75.4 212.7,61.7 214.2,61.7 214.2,75.4 216.3,75.4 216.3,54.9 224.7,54.9 224.7,41.3 230.6,41.3 230.6,48.1 233.1,48.1 233.1,41.3 233.1,41.3 233.1,34.5 237.3,34.5 237.3,20.8 241.9,20.8 241.9,34.5 244.0,34.5 244.0,20.8 249.8,20.8 249.8,41.3 259.9,41.3 259.9,61.7 261.8,61.7 261.8,48.1 264.7,48.1 264.7,61.7 266.7,61.7 266.7,75.4 269.9,75.4 269.9,61.7 274.8,61.7 274.8,48.1 285.0,48.1 285.0,54.9 287.6,54.9 287.6,41.3 288.5,41.3 288.5,61.7 294.7,61.7 294.7,68.5 294.7,68.5 294.7,75.4 296.2,75.4 296.2,54.9 300.1,54.9 300.1,48.1 300.1,48.1 300.1,41.3 301.0,41.3 301.0,48.1 301.0,48.1 301.0,54.9 301.0,54.9 301.0,61.7 304.3,61.7 304.3,54.9 304.3,54.9 304.3,48.1 306.5,48.1 306.5,68.5 310.8,68.5 310.8,82.2 316.5,82.2 316.5,68.5 321.1,68.5 321.1,54.9 321.8,54.9 321.8,61.7 321.8,61.7 321.8,68.5 323.0,68.5 323.0,54.9 325.2,54.9 325.2,48.1 329.1,48.1 329.1,54.9 329.1,54.9 329.1,61.7 329.1,61.7 329.1,68.5 329.6,68.5 329.6,61.7 329.6,61.7 329.6,54.9 330.1,54.9 330.1,68.5 332.0,68.5 332.0,68.5 332.0,102.6" fill="var(--neg)" opacity="0.22" clip-path="url(#dn)"/><polyline points="26.0,102.6 38.1,102.6 38.1,116.3 38.1,116.3 38.1,123.1 42.4,123.1 42.4,143.5 44.1,143.5 44.1,123.1 51.1,123.1 51.1,116.3 58.3,116.3 58.3,129.9 61.0,129.9 61.0,123.1 67.5,123.1 67.5,109.5 77.8,109.5 77.8,123.1 83.4,123.1 83.4,109.5 83.4,109.5 83.4,102.6 86.1,102.6 86.1,89.0 88.0,89.0 88.0,102.6 89.5,102.6 89.5,82.2 92.6,82.2 92.6,102.6 98.8,102.6 98.8,116.3 101.2,116.3 101.2,109.5 104.3,109.5 104.3,95.8 108.2,95.8 108.2,75.4 109.5,75.4 109.5,89.0 116.9,89.0 116.9,75.4 119.6,75.4 119.6,95.8 123.4,95.8 123.4,116.3 129.0,116.3 129.0,129.9 133.1,129.9 133.1,143.5 138.2,143.5 138.2,123.1 150.1,123.1 150.1,129.9 158.0,129.9 158.0,143.5 163.7,143.5 163.7,129.9 164.2,129.9 164.2,123.1 166.6,123.1 166.6,143.5 170.7,143.5 170.7,157.2 172.5,157.2 172.5,136.7 177.9,136.7 177.9,123.1 180.1,123.1 180.1,116.3 187.4,116.3 187.4,102.6 193.3,102.6 193.3,116.3 195.2,116.3 195.2,95.8 198.9,95.8 198.9,82.2 202.1,82.2 202.1,68.5 207.1,68.5 207.1,54.9 210.2,54.9 210.2,75.4 212.7,75.4 212.7,61.7 214.2,61.7 214.2,75.4 216.3,75.4 216.3,54.9 224.7,54.9 224.7,41.3 230.6,41.3 230.6,48.1 233.1,48.1 233.1,41.3 233.1,41.3 233.1,34.5 237.3,34.5 237.3,20.8 241.9,20.8 241.9,34.5 244.0,34.5 244.0,20.8 249.8,20.8 249.8,41.3 259.9,41.3 259.9,61.7 261.8,61.7 261.8,48.1 264.7,48.1 264.7,61.7 266.7,61.7 266.7,75.4 269.9,75.4 269.9,61.7 274.8,61.7 274.8,48.1 285.0,48.1 285.0,54.9 287.6,54.9 287.6,41.3 288.5,41.3 288.5,61.7 294.7,61.7 294.7,68.5 294.7,68.5 294.7,75.4 296.2,75.4 296.2,54.9 300.1,54.9 300.1,48.1 300.1,48.1 300.1,41.3 301.0,41.3 301.0,48.1 301.0,48.1 301.0,54.9 301.0,54.9 301.0,61.7 304.3,61.7 304.3,54.9 304.3,54.9 304.3,48.1 306.5,48.1 306.5,68.5 310.8,68.5 310.8,82.2 316.5,82.2 316.5,68.5 321.1,68.5 321.1,54.9 321.8,54.9 321.8,61.7 321.8,61.7 321.8,68.5 323.0,68.5 323.0,54.9 325.2,54.9 325.2,48.1 329.1,48.1 329.1,54.9 329.1,54.9 329.1,61.7 329.1,61.7 329.1,68.5 329.6,68.5 329.6,61.7 329.6,61.7 329.6,54.9 330.1,54.9 330.1,68.5 332.0,68.5 332.0,68.5" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linejoin="round"/><circle cx="237.3" cy="20.8" r="2.3" fill="var(--accent)"/><text x="233.3" y="15.8" text-anchor="end" fill="var(--accent)" font-weight="600" font-size="10.5">+12</text><circle cx="170.7" cy="157.2" r="2.3" fill="var(--neg)"/><text x="175.7" y="161.2" fill="var(--neg)" font-weight="600" font-size="10.5">-8</text><text x="179.0" y="188" text-anchor="middle" fill="var(--muted)" font-size="10.5">Ledning i poäng under matchen (över noll = vi leder)</text></svg></div>
+<ul class="flow">
+<li><span class="tag">P1 16–17</span>Sloga öppnade med 6–0 på Bajics and-one och Fribergs trea. Naivalurua fick två fouls på de första 1:35 och gick av. Holmes gjorde 12 av Luleås 16 poäng från bänken: trean till 3–6, dunken på snabbt anfall till 7–8, steal och dunk till 12–10 (Luleås första ledning) och trean till 15–12. Luleå sköt 5 av 20 och 2 av 11 treor i perioden.</li>
+<li><span class="tag">P2 18–20</span>Arvidssons lay-up efter Holmes steal, Hanssons trea och Holmes hoppskott gav 23–19. Sedan 0–10: Ryotts trea, Larssons trea efter Holmes bollförlust, Debricks returkorg och Grinevs snabba anfall till 23–29. Luleå gjorde 3 poäng på 6:07 (Galettes trea till 26–29), och Larssons trea och lay-up gav 29–37, Slogas största ledning. Galettes trea och Arvidssons lay-up med 8 sekunder kvar gav 34–37.</li>
+<li><span class="tag">P3 25–13</span>Ninkingiras lay-up efter Holmes steal gav 37–37. Efter Dujkovics 37–39 gick Luleå på 9–0: Galettes trea till 40–39 och Ninkingiras drive och två returkorgar till 46–39. Galettes trea gav 51–44, Arvidssons snabba anfall efter Galettes steal 53–44 och hans stepback 57–45, matchens största ledning. Luleå tog 7 offensiva returer i perioden och Sloga sköt 5 av 15.</li>
+<li><span class="tag">P4 24–28</span>Bajics trea, Debricks lay-up och Fribergs lay-up efter Galettes offensiva foul gav 61–57 med 8:32 kvar. Arvidssons två korgar gav 65–57 och Hanssons trea 70–63. Vid 72–63 gav en skyddsfoul och Ninkingiras flagranta foul på samma klocka Sloga 3 straffpoäng och bollen, och Friberg tog Sloga till 74–71 med en trea och en lay-up. Arvidsson svarade med returkorgen till 76–71, hoppskottet till 78–71 och drivet till 80–73. Efter ett 8-sekundersfel och en foul på Larssons treförsök var det 81–76, och Arvidssons straffar avgjorde.</li>
+</ul>
+<p class="caveat">Ställningar anges Luleå–Sloga. Det markerade fältet i diagrammet är Luleås längsta period utan poäng (3:20 i period 2, från 26–29 till 28–32).</p>
+
+<h2 id="lag">Lagstatistik</h2>
+<p class="lead">Luleå gjorde 1,06 poäng per anfall och Sloga 1,02. Skotteffektivitet och straffar var lika, så skillnaden kom från bollförlusterna: 10,2 % av Luleås anfall mot 14,3 % av Slogas.</p>
+<div class="kpi"><div><b>1,06</b><span>poäng/anfall Luleå (≈ 79 anfall)</span></div><div><b>1,02</b><span>poäng/anfall Sloga (≈ 77 anfall)</span></div><div><b>+0,04</b><span>skillnad per anfall</span></div></div>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Sloga</th></tr></thead><tbody>
+<tr><th scope="row">Effektiv FG%</th><td>44,2&nbsp;%</td><td class="w2">44,4&nbsp;%</td></tr>
+<tr><th scope="row">Bollförlust per anfall</th><td class="w">10,2&nbsp;%</td><td>14,3&nbsp;%</td></tr>
+<tr><th scope="row">Offensiv returandel</th><td>29,6&nbsp;%</td><td class="w2">31,9&nbsp;%</td></tr>
+<tr><th scope="row">Straffar per skott (FTM/FGA)</th><td>0,19</td><td>0,19</td></tr></tbody></table>
+<p class="caveat">Effektiv FG% räknar en trea som 1,5 skott. Anfall = skottförsök − offensiva returer + bollförluster + 0,44 × straffförsök (standardformel, uppskattning). Lagreturer ingår i returandelen.</p>
+<h3 class="sub">All statistik</h3>
+<table class="team"><thead><tr><th></th><th>Luleå</th><th>Sloga</th></tr></thead><tbody>
+<tr><th scope="row">Skott från fältet</th><td class="w">30/77</td><td>27/72</td></tr>
+<tr><th scope="row">Tvåpoängare</th><td class="w">22/48</td><td>17/39</td></tr>
+<tr><th scope="row">Trepoängare</th><td>8/29</td><td class="w2">10/33</td></tr>
+<tr><th scope="row">Straffar</th><td class="w">15/22</td><td>14/20</td></tr>
+<tr><th scope="row">Returer (off.)</th><td>48 (16)</td><td class="w2">49 (15)</td></tr>
+<tr><th scope="row">Assist</th><td>18</td><td>18</td></tr>
+<tr><th scope="row">Bollförluster</th><td class="w">8</td><td>11</td></tr>
+<tr><th scope="row">Steals</th><td class="w">7</td><td>2</td></tr>
+<tr><th scope="row">Block</th><td>2</td><td class="w2">3</td></tr>
+<tr><th scope="row">Poäng snabba anfall</th><td class="w">13</td><td>12</td></tr>
+<tr><th scope="row">Poäng på bollförluster</th><td>10</td><td>10</td></tr>
+<tr><th scope="row">Andrachanspoäng</th><td class="w">17</td><td>15</td></tr>
+<tr><th scope="row">Poäng i 3-sek.-området</th><td class="w">40</td><td>28</td></tr>
+<tr><th scope="row">Bänkpoäng</th><td>26</td><td class="w2">32</td></tr>
+<tr><th scope="row">Personliga fouls</th><td>21</td><td>21</td></tr></tbody></table>
+<div class="two">
+<div class="panel good"><h3>Det som fungerade</h3><ul><li><b>Bollvård:</b> 8 bollförluster på ≈ 79 anfall. Leach och Arvidsson spelade 31 minuter var utan bollförlust.</li><li><b>3-sekundersområdet:</b> 40–28. Luleå satte 16 av 30 lay-ups och dunkar, Sloga 12 av 24.</li><li><b>Period 3:</b> 25–13. Sloga sköt 5 av 15 och Luleå tog 7 offensiva returer, med Ninkingiras två returkorgar och Holmes hookshot.</li><li><b>Avslutningen:</b> Arvidsson 16 poäng i period 4, 5 av 5 från fältet och 6 av 6 straffar.</li></ul></div>
+<div class="panel bad"><h3>Problemen</h3><ul><li><b>Trepoängsskyttet:</b> 8 av 29 (27,6 %), 2 av 11 i period 1. Tvåpoängarna gick in på 45,8 %.</li><li><b>Defensiva returer:</b> Sloga tog 15 offensiva returer, Debrick 8, och gjorde 15 andrachanspoäng, inklusive matchens sista korg.</li><li><b>Straffarna:</b> 15 av 22. Utöver Arvidssons 8 av 8 satte laget 7 av 14, Holmes 4 av 10.</li><li><b>Period 2-torkan:</b> 3 poäng på 6:07 när 23–19 blev 26–32.</li></ul></div>
+</div>
+
+<h2 id="femmor">Femmor</h2>
+<p class="lead">Femman Arvidsson, Leach, Galette, Holmes och Ninkingira vann sina 11:00 med 32–18. Av det kom 25–12 i ett pass på 7:23 över halvtid som vände 26–32 till 51–44.</p>
+<div class="kpi"><div><b>+14</b><span>Arvidsson–Leach–Galette–Holmes–Ninkingira (11:00, 32–18)</span></div><div><b>−9</b><span>alla andra femmor (29:00, 51–60)</span></div><div><b>12:26</b><span>Naivaluruas speltid, begränsad av 5 fouls</span></div></div>
+<table class="team"><thead><tr><th></th><th>Poäng för–emot</th><th>Poäng/anfall för</th><th>emot</th></tr></thead><tbody>
+<tr><th scope="row">Arvidsson på plan (31:19)</th><td>72–62</td><td>1,13</td><td>1,00</td></tr>
+<tr><th scope="row">Arvidsson på bänken (8:41)</th><td>11–16</td><td>0,75</td><td>1,07</td></tr>
+<tr><th scope="row">Holmes på plan (27:34)</th><td>61–54</td><td>1,09</td><td>1,01</td></tr>
+<tr><th scope="row">Holmes på bänken (12:26)</th><td>22–24</td><td>0,97</td><td>1,03</td></tr></tbody></table>
+<p>Luleå vann Arvidssons minuter med 10 och Holmes med 7. Holmes och Naivalurua var aldrig på plan samtidigt, så Holmes minuter på bänken är samma minuter som Naivalurua spelade. Naivaluruas tidiga foulproblem gav Holmes de 27 minuterna.</p>
+<h3 class="sub">Bästa femmorna</h3>
+<article class="five"><p class="who">Arvidsson · Leach · Galette · Holmes · Ninkingira</p><div class="fs"><div><dd>11:00</dd><dt>Speltid</dt></div><div><dd>32–18</dd><dt>Poäng för–emot</dt></div><div><dd class="pos">+14</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 22 anfall</span><span>Poäng/anfall: <b>1,44</b> för · <b>0,93</b> emot</span></div><p class="note">Från 2:25 kvar av period 2 till 5:02 kvar av period 3 (26–32 till 51–44), plus 1:55 i period 4 från 61–55 till 65–57.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Leach · Holmes · Ninkingira</p><div class="fs"><div><dd>2:36</dd><dt>Speltid</dt></div><div><dd>7–5</dd><dt>Poäng för–emot</dt></div><div><dd class="pos">+2</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 6 anfall</span><span>Poäng/anfall: <b>1,17</b> för · <b>0,83</b> emot</span></div><p class="note">Öppnade period 2 från 16–17 till 23–22, med Hanssons trea till 21–17.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Leach · Galette · Naivalurua</p><div class="fs"><div><dd>3:38</dd><dt>Speltid</dt></div><div><dd>6–5</dd><dt>Poäng för–emot</dt></div><div><dd class="pos">+1</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 5 anfall</span><span>Poäng/anfall: <b>1,20</b> för · <b>1,00</b> emot</span></div><p class="note">På plan vid 74–71 i period 4 och gjorde 4–0 till 78–71 innan Holmes kom in.</p></article>
+<h3 class="sub">Svagaste femmorna</h3>
+<article class="five"><p class="who">D. Hansson · Leach · Nilsson · Holmes · Ninkingira</p><div class="fs"><div><dd>2:15</dd><dt>Speltid</dt></div><div><dd>2–8</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−6</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 3 anfall</span><span>Poäng/anfall: <b>0,67</b> för · <b>2,67</b> emot</span></div><p class="note">Öppnade period 4 från 59–47 till 61–55, med Bajics trea och Debricks lay-up.</p></article>
+<article class="five"><p class="who">Arvidsson · Leach · Galette · Naivalurua · Ninkingira (start)</p><div class="fs"><div><dd>3:27</dd><dt>Speltid</dt></div><div><dd>2–6</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−4</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 7 anfall</span><span>Poäng/anfall: <b>0,29</b> för · <b>0,87</b> emot</span></div><p class="note">Matchens första 1:35 (0–2), då Naivalurua fick två fouls, och 1:52 i period 4 från 65–57 till 67–61.</p></article>
+<article class="five"><p class="who">D. Hansson · Arvidsson · Galette · Naivalurua · Ninkingira</p><div class="fs"><div><dd>2:16</dd><dt>Speltid</dt></div><div><dd>7–10</dd><dt>Poäng för–emot</dt></div><div><dd class="neg">−3</dd><dt>+/-</dt></div></div><div class="ppp"><span>≈ 6 anfall</span><span>Poäng/anfall: <b>1,47</b> för · <b>1,51</b> emot</span></div><p class="note">Period 4 från 67–61 till 74–71: Hanssons trea till 70–63, sedan den flagranta foulen och Fribergs 5 raka poäng.</p></article>
+<p>Luleå använde 17 femmor. Startfemman spelade bara 3:27 tillsammans på grund av Naivaluruas fouls. Bästa paret var Holmes och Arvidsson (+13 på 20:14) och det svagaste Hansson och Ninkingira (−8 på 11:42).</p>
+<p class="caveat">Antal anfall per femma är uppskattat från play-by-play. Femmorna spelade bara några minuter var, så +/- påverkas mycket av enstaka anfall och ska inte användas för att döma en enskild spelare. Siffrorna är räknade från byten och poäng i play-by-play och stämmer exakt med den officiella +/- för alla spelare.</p>
+
+<h2 id="spelare">Spelare – BC Luleå</h2>
+<p>Arvidsson bar anfallet med 30 poäng och 66,6 % true shooting (skotteffektivitet där straffar räknas in), och Holmes gav 20 poäng och 10 returer från bänken. Nio spelare fick speltid; Enbom och Gonzalez spelade inte.</p>
+<article class="card"><header><span class="num">#20</span><h3>Jonatan Arvidsson</h3><span class="pm pos">+10</span></header>
+<dl class="stats"><div><dd>30</dd><dt>Poäng</dt></div><div><dd>11/19</dd><dt>FG</dt></div><div><dd>0/2</dd><dt>3P</dt></div><div><dd>8/8</dd><dt>FT</dt></div><div><dd>2</dd><dt>Ret</dt></div><div><dd>2</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>Matchens bäste: 30 poäng, 8 av 8 straffar, 7 framtvingade fouls och 0 bollförluster på 31 minuter. 16 poäng i period 4, där han gjorde 12 av lagets sista 13: straffarna till 72–63 och 74–66, returkorgen till 76–71, hoppskottet till 78–71 och drivet till 80–73. Det som kan bli bättre: 3 fouls i period 4, den sista gav Gayman två straffar till 67–63.</p><p class="min">31:19 speltid</p></article>
+<article class="card"><header><span class="num">#0</span><h3>Robert Holmes</h3><span class="pm pos">+7</span></header>
+<dl class="stats"><div><dd>20</dd><dt>Poäng</dt></div><div><dd>7/10</dd><dt>FG</dt></div><div><dd>2/4</dd><dt>3P</dt></div><div><dd>4/10</dd><dt>FT</dt></div><div><dd>10</dd><dt>Ret</dt></div><div><dd>3</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>12 poäng i period 1 från bänken, med två treor och två dunkar, 4 offensiva returer, 3 steals och 1 block. Hans steals gav Arvidssons lay-up till 18–17 och Ninkingiras lay-up till 37–37. Det som kan bli bättre: 4 av 10 straffar, bollförlusten vid 23–22 som blev Larssons trea och foulen på Larssons treförsök vid 81–73.</p><p class="min">27:34 speltid</p></article>
+<article class="card"><header><span class="num">#44</span><h3>Nicolas Galette</h3><span class="pm pos">+9</span></header>
+<dl class="stats"><div><dd>12</dd><dt>Poäng</dt></div><div><dd>4/10</dd><dt>FG</dt></div><div><dd>4/8</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>10</dd><dt>Ret</dt></div><div><dd>2</dd><dt>Ast</dt></div><div><dd>2</dd><dt>TO</dt></div></dl>
+<p>4 av 8 treor: 26–29, 32–37, 40–39 (ledningen i period 3) och 51–44. 10 returer, 2 steals och passningen till Arvidssons snabba anfall till 53–44. Det som kan bli bättre: 0 av 2 tvåpoängare och den offensiva foulen vid 61–55 som blev Fribergs lay-up.</p><p class="min">31:34 speltid</p></article>
+<article class="card"><header><span class="num">#12</span><h3>Jonathan Ninkingira</h3><span class="pm neg">−2</span></header>
+<dl class="stats"><div><dd>9</dd><dt>Poäng</dt></div><div><dd>4/8</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>1/2</dd><dt>FT</dt></div><div><dd>8</dd><dt>Ret</dt></div><div><dd>3</dd><dt>Ast</dt></div><div><dd>2</dd><dt>TO</dt></div></dl>
+<p>8 poäng i period 3, varav 6 i 9–0-rycket till 46–39 (en drive och två returkorgar). 5 offensiva returer, 3 assist, ett block och en steal vid 70–63. Det som kan bli bättre: den flagranta foulen vid 72–63 som gav Sloga två straffar och bollen, och stegfelet vid 67–61.</p><p class="min">28:50 speltid</p></article>
+<article class="card"><header><span class="num">#6</span><h3>Daniel Hansson (K)</h3><span class="pm neg">−1</span></header>
+<dl class="stats"><div><dd>6</dd><dt>Poäng</dt></div><div><dd>2/6</dd><dt>FG</dt></div><div><dd>2/6</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>2</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>Trean till 21–17 och trean till 70–63 med 4:41 kvar, sekunder efter att Sloga kommit till 67–63. 0 bollförluster på 22:52. Det som kan bli bättre: 4 missade treor, 0 assist och skyddsfoulen vid 53–44.</p><p class="min">22:52 speltid</p></article>
+<article class="card"><header><span class="num">#3</span><h3>Jalen Leach</h3><span class="pm pos">+7</span></header>
+<dl class="stats"><div><dd>4</dd><dt>Poäng</dt></div><div><dd>2/14</dd><dt>FG</dt></div><div><dd>0/2</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>7</dd><dt>Ret</dt></div><div><dd>7</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>7 assist och 0 bollförluster: passningarna till två av Galettes treor, Hanssons trea till 21–17, Holmes två dunkar och Arvidssons 78–71. 7 returer och returkorgen till 67–58. Det som kan bli bättre: 2 av 14 skott (14,3 % true shooting) och 4 missade lay-ups.</p><p class="min">31:30 speltid</p></article>
+<article class="card"><header><span class="num">#13</span><h3>Tuburu Naivalurua</h3><span class="pm neg">−2</span></header>
+<dl class="stats"><div><dd>2</dd><dt>Poäng</dt></div><div><dd>0/5</dd><dt>FG</dt></div><div><dd>0/1</dd><dt>3P</dt></div><div><dd>2/2</dd><dt>FT</dt></div><div><dd>6</dd><dt>Ret</dt></div><div><dd>1</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>3 offensiva returer, en av dem gav Arvidssons 76–71, och passningen till Hanssons trea till 70–63. Det som kan bli bättre: 5 fouls på 12:26, två av dem på matchens första 1:35, och 0 av 5 skott.</p><p class="min">12:26 speltid</p></article>
+<article class="card"><header><span class="num">#2</span><h3>Kembo Nilsson</h3><span class="pm neg">−4</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Poäng</dt></div><div><dd>0/2</dd><dt>FG</dt></div><div><dd>0/2</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>1</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>0</dd><dt>TO</dt></div></dl>
+<p>Spelade mitten av period 1 och början av period 4, utan bollförlust. 2 missade treor och 2 fouls. För få minuter för att säga mer.</p><p class="min">7:10 speltid</p></article>
+<article class="card"><header><span class="num">#11</span><h3>Leo Steinsen</h3><span class="pm pos">+1</span></header>
+<dl class="stats"><div><dd>0</dd><dt>Poäng</dt></div><div><dd>0/3</dd><dt>FG</dt></div><div><dd>0/3</dd><dt>3P</dt></div><div><dd>–</dd><dt>FT</dt></div><div><dd>2</dd><dt>Ret</dt></div><div><dd>0</dd><dt>Ast</dt></div><div><dd>1</dd><dt>TO</dt></div></dl>
+<p>Laget vann hans minuter med 9–8, och han tog en offensiv retur i period 2. Det som kan bli bättre: 3 missade treor i period 3 och bollförlusten vid 26–32. För få minuter för att säga mer.</p><p class="min">6:45 speltid</p></article>
+
+<h2 id="motstandare">Sloga</h2>
+<ul class="flow">
+<li><b>Niklas Larsson (#13)</b> 17 poäng på 39:40, 4 av 9 treor men 5 av 17 totalt. 8 poäng i period 2, bland annat trean till 29–35 och lay-upen till 29–37.</li>
+<li><b>Kj Debrick (#32)</b> 15 poäng och 15 returer från bänken, 8 av dem offensiva. 8 poäng i period 4, inklusive matchens sista korg.</li>
+<li><b>Lukas Friberg (#5)</b> 14 poäng och 8 assist, 3 av 10 treor. Trean till 74–69 och lay-upen till 74–71 i period 4. Fick 5 fouls.</li>
+<li><b>Timur Grinev (#44)</b> 11 poäng på 6 skott (5 av 6) på 14:27, alla under de tre första perioderna.</li>
+</ul>
+
+<h2 id="nasta">Till nästa match</h2>
+<ol class="todo">
+<li><b>Boxa ut centern.</b> Sloga tog 15 offensiva returer och 15 andrachanspoäng; Debrick ensam 8 offensiva returer, inklusive den sista korgen.</li>
+<li><b>Straffarna.</b> 15 av 22. Utöver Arvidssons 8 av 8 satte laget 7 av 14. Vid 80–73 satte Holmes 1 av 2.</li>
+<li><b>Fouls i slutperioden.</b> 10 lagfouls i period 4 gav Sloga 13 straffförsök (11 satta). Den flagranta foulen vid 72–63 gav 3 poäng och bollen på samma klocka.</li>
+<li><b>Behåll bollvården.</b> 8 bollförluster och 7 steals mot 2 avgjorde en match där skotteffektiviteten var lika.</li>
+</ol>
+<footer>Match spelad 19 december 2026 i Fyrishov, Uppsala. Källa: officiell statistik och play-by-play (Genius Sports). Publik: 442.</footer>
+</main></body></html>
