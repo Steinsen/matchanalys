@@ -1,6 +1,46 @@
 {
   "matcher": [
     {
+      "datum": "2026-12-19",
+      "lag": "BC Luleå",
+      "motstandare": "Sloga Uppsala",
+      "hemma": false,
+      "for": 83,
+      "emot": 78,
+      "url": "matcher/2026-12-19-bc-lulea-sloga-uppsala.html",
+      "sammanfattning": "Luleå låg under 29–37 före halvtid men vände med ett 17–2-ryck och vann period 3 med 25–13. Sloga kom till 74–71 med 2:46 kvar, men Jonatan Arvidsson (30 poäng, 16 i period 4) gjorde 12 av lagets sista 13 poäng. Luleå vann på bollförlusterna, 8 mot 11, och 3-sekundersområdet, 40–28.",
+      "sammanfattning_en": "Luleå trailed 29–37 before half-time but turned it with a 17–2 run and won the third quarter 25–13. Sloga closed to 74–71 with 2:46 left, but Jonatan Arvidsson (30 points, 16 in the fourth) scored 12 of the team's last 13. Luleå won the turnover battle 8 to 11 and the paint 40–28.",
+      "spelare": [
+        "Nicolas Galette",
+        "Jalen Leach",
+        "Jonatan Arvidsson",
+        "Jonathan Ninkingira",
+        "Robert Holmes",
+        "Daniel Hansson",
+        "Tuburu Naivalurua",
+        "Kembo Nilsson",
+        "Leo Steinsen",
+        "Niklas Larsson",
+        "Kj Debrick",
+        "Lukas Friberg",
+        "Timur Grinev",
+        "Milos Bajic",
+        "Leo Ryott",
+        "Dalton Gayman",
+        "Marko Dujkovic",
+        "Alan Zekovic",
+        "Kenan Barlov",
+        "Maximus Karamouzis"
+      ],
+      "taggar": [
+        "seger",
+        "borta",
+        "bollförluster",
+        "returer",
+        "slutminuter"
+      ]
+    },
+    {
       "datum": "2026-12-15",
       "lag": "BC Luleå",
       "motstandare": "Nässjö Basket",
